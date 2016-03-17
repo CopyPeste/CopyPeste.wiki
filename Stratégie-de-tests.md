@@ -4,12 +4,12 @@
 
 Pour s'assurer du bon fonctionnement de CopyPeste auprès de ses utilisateurs, quatre types de tests sont développés en parallèle du projet:
 
-| Type de test        | Description                                                                                             | Périmètre                     |
-|---------------------|---------------------------------------------------------------------------------------------------------|-------------------------------|
-| **Test de charge**      | Vérification de la fiabilité des algorithmes en leur faisant traiter de plus en plus de données         | Test des modules d'analyse    |
-| **Test de performance** | Vérification du temps de traitement.                                                                    | Test des modules d'analyse    |
-| **Test de stabilité**   | Injection des données aléatoires dans le programme (fuzzing)                                            | Couverture complète du projet |
-| **Test de régression**  | Assurance que l’ajout de code n’a pas introduit de défaut dans d’autres parties non modifiées du projet | Couverture complète du projet |
+| Type de test    | Description                                          | Périmètre                  |
+|-----------------|------------------------------------------------------|----------------------------|
+| **Charge**      | Faire traiter de plus en plus de données à un module | Test des modules d'analyse |
+| **Performance** | Vérification du temps de traitement                  | Test des modules d'analyse |
+| **Stabilité**   | Injection de données aléatoires dans le programme    | Couverture total du projet |
+| **Régression**  | Assurance qu'une modification de code n’a pas introduit de défaut dans CopyPeste  | Couverture total du projet |
 
 ## Configuration prérequise
 
