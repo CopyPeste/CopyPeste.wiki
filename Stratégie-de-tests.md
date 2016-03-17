@@ -6,10 +6,10 @@ Pour s'assurer du bon fonctionnement de CopyPeste auprès de ses utilisateurs, q
 
 | Type de test    | Description                                          | Périmètre                  |
 |-----------------|------------------------------------------------------|----------------------------|
-| **Charge**      | Faire traiter de plus en plus de données à un module | Test des modules d'analyse |
-| **Performance** | Vérification du temps de traitement                  | Test des modules d'analyse |
-| **Stabilité**   | Injection de données aléatoires dans le programme    | Couverture total du projet |
-| **Régression**  | Assurance qu'une modification de code n’a pas introduit de défaut dans CopyPeste  | Couverture total du projet |
+| [Charge](#test-de-charge)| Faire traiter de plus en plus de données à un module | Test des modules d'analyse |
+| [Performance](#test-de-performance) | Vérification du temps de traitement       | Test des modules d'analyse |
+| [Stabilité](#test-de-stabilité) | Injection de données aléatoires dans le programme | Couverture total du projet |
+| [Régression](#test-de-régression)  | Assurance qu'une modification de code n’a pas introduit de défaut dans CopyPeste  | Couverture total du projet |
 
 ## Configuration prérequise
 
