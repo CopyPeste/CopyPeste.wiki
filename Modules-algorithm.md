@@ -6,9 +6,9 @@ Liste des différents modules d'analyse ainsi que leur état d'avancement.
 
 |Nom | Status | Déscription |
 |---------------------|--------|-------------|
-|[Find Duplicate Files](#Find-Duplicate-Files)|Optimisation|Ce module a pour but de trouver des fichiers dupliqué|
-|[Duplicated Project](#Duplicated-Project)|Développement|Ce module a pour but de calculer le pourcentage de ressemblance entre plusieur projets|
-|[Find Content Files](Find-Content-Files)|Développement|Ce module a pour but de vérifier si un morceau de code ce retrouve dans d'autre fichiers|
+|[Find Duplicate Files](#find-duplicate-files)|Optimisation|Ce module a pour but de trouver des fichiers dupliqué|
+|[Duplicated Project](#duplicated-project)|Développement|Ce module a pour but de calculer le pourcentage de ressemblance entre plusieur projets|
+|[Find Content Files](find-content-files)|Développement|Ce module a pour but de vérifier si un morceau de code ce retrouve dans d'autre fichiers|
 
 ***
 
