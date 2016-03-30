@@ -34,3 +34,5 @@ Pour plus de détail : [Modules Framework](https://github.com/CopyPeste/CopyPest
 
 Accessible par l’utilisateur au travers du module graphique, les modules internes seront la liste
 des commandes que l’utilisateur pourra utiliser au travers du module graphique.
+
+Pour plus de détail : [Modules Framework](https://github.com/CopyPeste/CopyPeste/wiki/Modules-Framework)
