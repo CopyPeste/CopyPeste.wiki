@@ -1,6 +1,6 @@
 ## Modules
 
-CopyPeste regroupe à ce jours deux type de modules distinc
+CopyPeste regroupe à ce jours deux type de modules distinct
 
 ###  1. Modules d’analyses
 
