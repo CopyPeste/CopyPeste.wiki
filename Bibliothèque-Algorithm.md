@@ -12,12 +12,11 @@ encapsulé dans du Ruby pour faciliter leurs utilisations.
 |Nom|
 |---|
 |[Levenshtein](#levenshtein)|
-|[R-sync](#R-sync)|
-|[Fdupes](#Fdupes)|
-|[Diff](#Diff)|
+|[R-sync](#r-sync)|
+|[Fdupes](#fdupes)|
+|[Diff](#diff)|
 
 ***
-
 
 ## Déscription des algorithmes utilisé
 
