@@ -1,5 +1,13 @@
 ## Modules
 
+CopyPeste est basé sur un système Framework, l’intérêt étant de pouvoir être
+générique à la recherche dans l’arbre des ports et surtout de laisser la possibilité à d’autres
+développeurs de participer à notre projet qui sera open source.
+Pour laisser l’opportunité de rajouter des fonctionnalités facilement, notre programme aura
+une architecture agent. Cette architecture permet d’être modulable, chaque type de module
+aura sa propre manière de fonctionner. Ainsi chaque développeur pourra garder la même
+logique de développement pour chaque type de module.
+
 CopyPeste regroupe à ce jours deux type de modules distinct
 
 ###  1. Modules d’analyses
