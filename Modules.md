@@ -12,7 +12,7 @@ CopyPeste regroupe à ce jours deux type de modules distinct
 
 ###  1. Modules d’analyses
 
-Développés en Ruby et à l’aide des bibliothèques d’algorithme, ces modules effectueront
+Développés en Ruby et à l’aide de la [bibliothèques d’algorithme](https://github.com/CopyPeste/CopyPeste/wiki/Biblioth%C3%A8que-Algorithm), ces modules effectueront
 des analyses sur les codes sources que contient l’arbre des ports d’OpenBSD. Premier module
 développé, le FDF (Find Duplicate Files) sera en charge de rechercher les fichiers dupliqués que
 contient l’arbre des ports. De ce module découleront d’autres modules qui permettront d’affiner
