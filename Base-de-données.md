@@ -50,8 +50,7 @@ informations sur les extensions du système sans avoir à parcourir l’arbre de
 |------------|----|-----------|
 |Name|Chaine de caractères|Nom de l’extension (exemple: “c”, “cpp”)|
 |files|Tableau de MongoID de fichiers|Tableau permettant d’obtenir la liste des fichiers possédant l’extension courante|
-|sim|Tableau de MongoID d’extension|Tableau permettant d’obtenir une liste d’extension similaire à l’extension
-courante (“.h” et “.hh” par exemple)|
+|sim|Tableau de MongoID d’extension|Tableau permettant d’obtenir une liste d’extension similaire à l’extension courante (“.h” et “.hh” par exemple)|
 |_id|MongoID|Id unique pour chaque document|
 
 ***
