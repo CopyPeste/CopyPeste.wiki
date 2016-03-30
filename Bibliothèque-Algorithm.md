@@ -7,5 +7,31 @@ plus, les algorithmes sont développés en C pour optimiser le temps de traiteme
 encapsulé dans du Ruby pour faciliter leurs utilisations.
 
 
-## Suite..
+### Liste des algorithmes présent dans CopyPeste
 
+|Nom|
+|---|
+|[Levenshtein](#levenshtein)|
+|[R-sync](#R-sync)|
+|[Fdupes](#Fdupes)|
+|[Diff](#Diff)|
+
+***
+
+## Déscription des algorithmes utilisé
+
+### Levenshtein
+
+Décription du lev
+
+### R-sync
+
+Déscription du R-Sync
+
+### Fdupes
+
+Déscription du Fdupes
+
+### Diff
+
+Déscription du Diff
