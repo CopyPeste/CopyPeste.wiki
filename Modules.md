@@ -8,7 +8,7 @@ une architecture agent. Cette architecture permet d’être modulable, chaque ty
 aura sa propre manière de fonctionner. Ainsi chaque développeur pourra garder la même
 logique de développement pour chaque type de module.
 
-CopyPeste regroupe à ce jours deux type de modules distinct
+CopyPeste regroupe à ce jours trois type de modules distinct
 
 ###  1. Modules d’analyses
 
@@ -29,3 +29,8 @@ de notifier l’utilisateur des actions, résultats et des possibles erreurs pro
 utilisés.
 
 Pour plus de détail : [Modules Framework](https://github.com/CopyPeste/CopyPeste/wiki/Modules-Framework)
+
+###  3. Modules interne
+
+Accessible par l’utilisateur au travers du module graphique, les modules internes seront la liste
+des commandes que l’utilisateur pourra utiliser au travers du module graphique.
