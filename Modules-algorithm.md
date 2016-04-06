@@ -19,7 +19,7 @@ Liste des différents modules d'analyse ainsi que leur état d'avancement.
 
 Ce module est chargé d’enregistrer en base chaque possible duplication, plus ou moins totale des fichiers se trouvant dans l’arbre des ports. Pour se faire, il se servira de l’empreinte système générée lors du premier lancement de CopyPeste, c’est-à-dire qu’il devra faire plusieurs milliers de requêtes GET pour charger en mémoire l’ensemble de ces données. Puisque le nombre de fichiers plus ou moins dupliqué est aujourd’hui inconnu, le nombre de nouvelles entrées en base ne peut qu’être estimé sur ce module. Cependant, au vu de la taille de l’arbre des ports, si 5% des fichiers se trouvent dupliqués, cela représentera tout de même plusieurs milliers d’entrées en base.
 
-### Duplicated Project
+### Search Project Similarity
 
 Ici la description du modules
 
