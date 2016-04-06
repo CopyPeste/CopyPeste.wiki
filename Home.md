@@ -1,8 +1,9 @@
 
-![Logo](http://i67.tinypic.com/1z3pl46.png) 
-***
+![Logo](http://i67.tinypic.com/2vvqq9l.png)
 
 # CopyPeste
+***
+
 
 CopyPeste est un projet de recherche ayant pour objectif d'analyser l'ensemble des sources de l'arbre des ports d’OpenBSD. En effet, il a été constaté qu'il existait un réel manque de visibilité concernant les possibles redondances, duplications ou encore vulnérabilités contenues dans ces sources.
 Afin de réaliser cette recherche, des outils sont développés dans le but de générer des données statistiques sur les sources qui seront analysées. Ces outils d'analyses sont développés et utilisables grâce à un [Framework](https://github.com/CopyPeste/CopyPeste/wiki/Framework) accessible par un mode console.
@@ -17,7 +18,7 @@ Pour finir, le [Framework](https://github.com/CopyPeste/CopyPeste/wiki/Framework
 ## I. Représentation de l’architecture globale
 
 
-### Schema
+![Globale](http://i67.tinypic.com/2qth0er.png)
 
 
 ## II. Vue logique de l’application
@@ -82,7 +83,7 @@ Ces dernières sont appelé modules internes et sont lancés depuis un module gr
 
 ## III. Vue Processus
 
-### Schema !
+![Vue processus](http://i66.tinypic.com/2wcqjp5.png)
 
 La partie CPCore contient les modules, il les embarque au démarrage de CopyPeste. Tous les modules héritent d’un type d’interface, permettant au Core de communiquer avec chaque type de module de leur propre manière. Cet héritage donne au Core une façade de communication avec les modules. L’intérêt étant de pouvoir utiliser les modules sans connaître les détails de fonctionnement interne à chacun.
 
