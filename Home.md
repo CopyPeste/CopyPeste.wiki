@@ -25,6 +25,8 @@ Pour finir, le [Framework](https://github.com/CopyPeste/CopyPeste/wiki/Framework
 ###  A. Vue Globale
 
 **1. Design**
+***
+
 
 Le design de CopyPeste a été pensé de manière à être le plus générique possible puisqu’il est basé sur une architecture agent, c’est-à-dire que le projet est capable de gérer plusieurs types de modules ayant des comportements différents. Il existe aujourd’hui trois types de modules :
 
@@ -38,6 +40,8 @@ L’intérêt de ce système étant de pouvoir laisser la possibilité à des d�
 fonctionnalités au projet.
 
 **2. Fonctionnement interne**
+***
+
 
 Le fonctionnement interne de CopyPeste ne possède que deux composantes principales. Tout d’abord, le chargement dynamique de modules. Lors du démarrage du projet, seul un module graphique est chargé en mémoire, c’est-à-dire le module avec lequel un utilisateur communique avec le Framework. Par la suite, chaque commande effectuée par l’utilisateur se fera de manière dynamique, c’est-à-dire qu’un module n’est chargé en mémoire que s’il a besoin d’être exécuté.
 
@@ -50,6 +54,8 @@ ci est à présent capable de faire fonctionner n’importe quel types de module
 ### B. Composants principaux
 
 **1. Composants externes**
+***
+
 
 La majeure partie de CopyPeste est développé avec Ruby (système de threading, gestion des modules, modules d’analyse...). Cependant, le langage C est également utilisé pour le développement des algorithmes, cela permettant de gagner du temps d’exécution.
 
@@ -58,6 +64,8 @@ Côté [base de données](https://github.com/CopyPeste/CopyPeste/wiki/Base-de-do
 Pour terminer sur les composants externes au projet, notre Framework utilise également diverse bibliothèques externes Ruby appelé des « Gem ». Par exemple, la gem FFI est utilisé pour faciliter la communication entre les parties des programmes écrits en C avec celles écrits en Ruby.
 
 **2. Composants internes**
+***
+
 
 En plus des composants externes, CopyPeste peut être divisé en plusieurs gros composants internes:
 
