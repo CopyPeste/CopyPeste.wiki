@@ -1,6 +1,8 @@
 
 # CopyPeste
 ***
+![Logo](http://i67.tinypic.com/1z3pl46.png) 
+***
 
 
 
