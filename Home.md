@@ -5,15 +5,14 @@
 # CopyPeste
 
 CopyPeste est un projet de recherche ayant pour objectif d'analyser l'ensemble des sources de l'arbre des ports d’OpenBSD. En effet, il a été constaté qu'il existait un réel manque de visibilité concernant les possibles redondances, duplications ou encore vulnérabilités contenues dans ces sources.
-Afin de réaliser cette recherche, des outils sont développés dans le but de générer des données statistiques sur les sources qui seront analysées. Ces outils d'analyses sont développés et utilisables grâce à un Framework accessible par un mode console.
+Afin de réaliser cette recherche, des outils sont développés dans le but de générer des données statistiques sur les sources qui seront analysées. Ces outils d'analyses sont développés et utilisables grâce à un [Framework](https://github.com/CopyPeste/CopyPeste/wiki/Framework) accessible par un mode console.
 
 CopyPeste repose sur une architecture dite "modulaire". Une telle architecture présente l'avantage de pouvoir créer, modifier ou supprimer des éléments du projet indépendamment les uns des autres, dans la mesure où ceux-ci n'affectent pas le fonctionnement du reste du projet.
 
 De son nom courant, "orientée agents", cette architecture se définie par un ensemble d'agents logiciels qui, en plus d'être dotés d'une capacité d'exécution leur étant propre, interagissent et partagent des informations des disponibilités et des objectifs de chacun.
 Les différentes briques de CopyPeste s'articulent donc autour d'un composant principal appelé "Core". Ce dernier permet de mettre en relation l'interface de saisie utilisateur et le reste des briques du projet, à savoir: les modules internes et les modules d'analyse. Notre projet intègre également une base de données et une bibliothèque d'algorithmes afin de mener à bien l'analyse des sources de l'arbre des ports d'OpenBSD. Ci-après, un diagramme de paquetage représentant l'architecture du projet.
 
-Pour finir, le Framework, les modules et les bibliothèques sont développés de manière à ce que les
-développeurs/contributeurs souhaitant enrichir l'outil d'analyse puissent le faire de manière simple et intuitive.
+Pour finir, le [Framework](https://github.com/CopyPeste/CopyPeste/wiki/Framework), les [modules](https://github.com/CopyPeste/CopyPeste/wiki/Modules) et les [bibliothèques](https://github.com/CopyPeste/CopyPeste/wiki/Biblioth%C3%A8que-Algorithm) sont développés de manière à ce que les développeurs/contributeurs souhaitant enrichir l'outil d'analyse puissent le faire de manière simple et intuitive.
 
 ## I. Représentation de l’architecture globale
 
@@ -38,10 +37,6 @@ Le design de CopyPeste a été pensé de manière à être le plus générique p
 L’intérêt de ce système étant de pouvoir laisser la possibilité à des développeurs externes d’ajouter de nouvelles
 fonctionnalités au projet.
 
-Pour faciliter l’ajout de nouvelles fonctionnalités, CopyPeste a également été construit sur le model d’un Framework.
-De cette manière, un module peut être ajouté directement depuis une interface graphique simplifiant le processus
-d’ajout de module.
-
 **2. Fonctionnement interne**
 
 Le fonctionnement interne de CopyPeste ne possède que deux composantes principales. Tout d’abord, le chargement dynamique de modules. Lors du démarrage du projet, seul un module graphique est chargé en mémoire, c’est-à-dire le module avec lequel un utilisateur communique avec le Framework. Par la suite, chaque commande effectuée par l’utilisateur se fera de manière dynamique, c’est-à-dire qu’un module n’est chargé en mémoire que s’il a besoin d’être exécuté.
@@ -58,7 +53,7 @@ ci est à présent capable de faire fonctionner n’importe quel types de module
 
 La majeure partie de CopyPeste est développé avec Ruby (système de threading, gestion des modules, modules d’analyse...). Cependant, le langage C est également utilisé pour le développement des algorithmes, cela permettant de gagner du temps d’exécution.
 
-Côté base de données, c’est MongoDB qui est utilisé pour stocker les données produites par CopyPeste mais également pour la sauvegarde de diverses informations sur l’arbre des ports. Cependant, MongoDB n’est pas utilisé tel quel dans notre projet mais est encapsulé de la manière MOR, ce qui facilite le développement et l’utilisation de la base.
+Côté [base de données](https://github.com/CopyPeste/CopyPeste/wiki/Base-de-donn%C3%A9es), c’est MongoDB qui est utilisé pour stocker les données produites par CopyPeste mais également pour la sauvegarde de diverses informations sur l’arbre des ports.
 
 Pour terminer sur les composants externes au projet, notre Framework utilise également diverse bibliothèques externes Ruby appelé des « Gem ». Par exemple, la gem FFI est utilisé pour faciliter la communication entre les parties des programmes écrits en C avec celles écrits en Ruby.
 
@@ -93,6 +88,6 @@ Le modèle de données de CopyPeste est une des composantes majeures du projet. 
 grande quantité de fichiers, l’architecture de la base est donc primordiale pour assurer la rapidité du traitement.
 Cependant, CopyPeste étant un projet orienté recherche, une partie du modèle présenté dans ce document sera
 amené à fortement changer lors du développement du produit. Pour justement assurer la flexibilité de la base, le choix
-a été fait d’utiliser le système de base de données orientée document MongoDB.
+a été fait d’utiliser le système de base de données orientée document MongoDB. Cependant, MongoDB n’est pas utilisé tel quel dans notre projet mais est encapsulé de la manière MOR, ce qui facilite le développement et l’utilisation de la base.
 
-Voir : Base de donnée
+Voir : [Base de données](https://github.com/CopyPeste/CopyPeste/wiki/Base-de-donn%C3%A9es)
