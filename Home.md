@@ -75,8 +75,6 @@ En plus des composants externes, CopyPeste peut être divisé en plusieurs gros 
 
 * **Modules graphiques** : Ces modules permettent la communication entre un utilisateur et CopyPeste, d’un côté pour configurer, sélectionner et lancer un module d’analyse, de l’autre pour obtenir des résultats de ce dernier. Le premier module actuellement en développement est le mode console.
 
-* **Communication inter thread** : Pour permette le fonctionnement des différentes parties de CopyPeste, celui-ci a besoin de plusieurs threads. Cependant, les différentes parties du projet ont tout de même besoin de recevoir des informations d’autres parties. Par conséquent, un système de communication inter-thread a été pensé et la première version de celui-ci a été développée.
-
 * **Chargement dynamique de module** : Pour faciliter l’utilisation du projet et réduire la consommation en mémoire du projet, tout CopyPeste n’est pas chargé au démarrage. Par exemple, les modules d’analyse ne sont chargés qu’après une demande explicite de la part de l’utilisateur. Cette partie du projet a été développé.
 
 * **Modules internes** : Chaque utilisateur du projet peut, s’il le souhaite, y ajouter de nouvelles fonctionnalités.
