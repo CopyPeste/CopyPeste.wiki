@@ -12,8 +12,6 @@ CopyPeste repose sur une architecture dite "modulaire". Une telle architecture p
 De son nom courant, "orientée agents", cette architecture se définie par un ensemble d'agents logiciels qui, en plus d'être dotés d'une capacité d'exécution leur étant propre, interagissent et partagent des informations des disponibilités et des objectifs de chacun.
 Les différentes briques de CopyPeste s'articulent donc autour d'un composant principal appelé "Core". Ce dernier permet de mettre en relation l'interface de saisie utilisateur et le reste des briques du projet, à savoir: les modules internes et les modules d'analyse. Notre projet intègre également une base de données et une bibliothèque d'algorithmes afin de mener à bien l'analyse des sources de l'arbre des ports d'OpenBSD.
 
-Pour finir, le [Framework](https://github.com/CopyPeste/CopyPeste/wiki/Framework), les [modules](https://github.com/CopyPeste/CopyPeste/wiki/Modules) et la [bibliothèque](https://github.com/CopyPeste/CopyPeste/wiki/Biblioth%C3%A8que-Algorithme) sont développés de manière à ce que les développeurs/contributeurs souhaitant enrichir l'outil d'analyse,  puissent le faire de manière simple et intuitive.
-
 ## I. Représentation de l’architecture globale
 
 
@@ -22,50 +20,26 @@ Pour finir, le [Framework](https://github.com/CopyPeste/CopyPeste/wiki/Framework
 
 ## II. Vue logique de l’application
 
-###  A. Vue Globale
-
-**1. Design**
-***
-
-
-Le design de CopyPeste a été pensé de manière à être le plus générique possible puisqu’il est basé sur une architecture agent, c’est-à-dire que le projet est capable de gérer plusieurs types de modules ayant des comportements différents. Il existe aujourd’hui trois types de modules :
-
-* Graphique : Ces modules permettent à l’utilisateur d’interagir avec le projet.
-
-* Interne : Fonctionnalités accessible depuis un module graphique.
-
-* Analyse : C’est au travers de ces modules que s’effectuent les recherches dans l’arbre des ports.
-
-L’intérêt de ce système étant de pouvoir laisser la possibilité à des développeurs externes d’ajouter de nouvelles
-fonctionnalités au projet.
-
-**2. Fonctionnement interne**
-***
-
+###  A. Fonctionnement interne
 
 Le fonctionnement interne de CopyPeste ne possède que deux composantes principales. Tout d’abord, le chargement dynamique de modules. Lors du démarrage du projet, seul un module graphique est chargé en mémoire, c’est-à-dire le module avec lequel un utilisateur communique avec le Framework. Par la suite, chaque commande effectuée par l’utilisateur se fera de manière dynamique, c’est-à-dire qu’un module n’est chargé en mémoire que s’il a besoin d’être exécuté.
 
 La deuxième composante est la communication inter thread. En effet, pour que le module graphique et un module d’analyse puisse fonctionner en même temps, chacun de ces modules est exécuté dans un thread différent. Pourtant, certaines informations données par le module d’analyse doivent être transmis à l’utilisateur comme les erreurs ou le temps restant avant la fin d’un module. De ce fait, un système de communication inter thread est mis en place pour
 permettre ces échanges.
 
-La force de CopyPeste est qu’en combinant un design intelligent avec un fonctionnement interne très générique, celui-
-ci est à présent capable de faire fonctionner n’importe quel types de modules, peu importe ce qu’il est censé faire.
-
 ### B. Composants principaux
 
 **1. Composants externes**
 ***
 
+La majeure partie de CopyPeste est développé avec Ruby (Framework et certaines parties des modules d'analyses). Cependant, le langage C est également utilisé pour le développement des algorithmes, cela permettant de gagner du temps d’exécution.
 
-La majeure partie de CopyPeste est développé avec Ruby (système de threading, gestion des modules, modules d’analyse...). Cependant, le langage C est également utilisé pour le développement des algorithmes, cela permettant de gagner du temps d’exécution.
+Côté [base de données](https://github.com/CopyPeste/CopyPeste/wiki/Base-de-donn%C3%A9es), MongoDB est utilisé pour stocker les données produites par CopyPeste mais également pour la sauvegarde de diverses informations sur l’arbre des ports.
 
-Côté [base de données](https://github.com/CopyPeste/CopyPeste/wiki/Base-de-donn%C3%A9es), c’est MongoDB qui est utilisé pour stocker les données produites par CopyPeste mais également pour la sauvegarde de diverses informations sur l’arbre des ports.
-
-Pour terminer sur les composants externes au projet, notre Framework utilise également diverse bibliothèques externes Ruby appelé des « Gem ». Par exemple, la gem FFI est utilisé pour faciliter la communication entre les parties des programmes écrits en C avec celles écrits en Ruby.
+Pour terminer sur les composants externes au projet, notre Framework utilise également diverse Gem comme, par exemple, la gem FFI qui est utilisé pour faciliter la communication entre les parties des programmes écrits en C avec celles écrits en Ruby.
 
 **2. Composants internes**
 ***
-
 
 En plus des composants externes, CopyPeste peut être divisé en plusieurs gros composants internes:
 
@@ -93,7 +67,7 @@ Chaque type de module a sa propre interface et donc sa propre manière de commun
 Le modèle de données de CopyPeste est une des composantes majeures du projet. Celui-ci devant traiter une
 grande quantité de fichiers, l’architecture de la base est donc primordiale pour assurer la rapidité du traitement.
 Cependant, CopyPeste étant un projet orienté recherche, une partie du modèle présenté dans ce document sera
-amené à fortement changer lors du développement du produit. Pour justement assurer la flexibilité de la base, le choix
+amené à fortement changer. Pour justement assurer la flexibilité de la base, le choix
 a été fait d’utiliser le système de base de données orientée document MongoDB. Cependant, MongoDB n’est pas utilisé tel quel dans notre projet mais est encapsulé de la manière MOR, ce qui facilite le développement et l’utilisation de la base.
 
 Voir : [Base de données](https://github.com/CopyPeste/CopyPeste/wiki/Base-de-donn%C3%A9es)
