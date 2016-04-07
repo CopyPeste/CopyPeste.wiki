@@ -15,7 +15,7 @@ CopyPeste regroupe à ce jours trois type de modules distinct
 Développés en Ruby et à l’aide de la [bibliothèques d’algorithme](https://github.com/CopyPeste/CopyPeste/wiki/Biblioth%C3%A8que-Algorithm), ces modules effectueront
 des analyses sur les codes sources que contient l’arbre des ports d’OpenBSD.
 
-Pour plus de détail : [Modules Algorithm](https://github.com/CopyPeste/CopyPeste/wiki/Modules-algorithm)
+Pour plus de détails : [Modules Algorithm](https://github.com/CopyPeste/CopyPeste/wiki/Modules-algorithm)
 
 ###  2. Modules graphiques
 
@@ -25,11 +25,11 @@ capacité de traiter des commandes comme le lancement et la configuration de mod
 de notifier l’utilisateur des actions, résultats et des possibles erreurs provenant des modules d’analyse
 utilisés.
 
-Pour plus de détail : [Modules Framework](https://github.com/CopyPeste/CopyPeste/wiki/Modules-Framework)
+Pour plus de détails : [Modules Framework](https://github.com/CopyPeste/CopyPeste/wiki/Modules-Framework)
 
 ###  3. Modules interne
 
 Accessible par l’utilisateur au travers du module graphique, les modules internes seront la liste
 des commandes que l’utilisateur pourra utiliser au travers du module graphique.
 
-Pour plus de détail : [Modules Framework](https://github.com/CopyPeste/CopyPeste/wiki/Modules-Framework)
+Pour plus de détails : [Modules Framework](https://github.com/CopyPeste/CopyPeste/wiki/Modules-Framework)
