@@ -1,16 +1,15 @@
 # Base de données
 
-Cette base possèdera deux fonctions principales. Premièrement, elle contiendra des
-informations précalculées comme, par exemple, une représentation organisée de l’arbre des ports
-d’OpenBSD. Sauvegarder certaines données permettra de gagner du temps de traitement lors du
-fonctionnement des modules puisque certains traitements ne seront effectués qu’une seule fois, au
-premier lancement du programme, plutôt au lancement de chaque module.
-La seconde fonction de cette partie du projet sera de stocker les résultats de l’analyse de chaque
-module. Ainsi, les futurs modules développés pourront se servir du résultat des modules précédents
-sans avoir à les relancer.
-La base de données utilisée sera de type MongoDB.
+## Utilité
+Cette base possède deux fonctions principales. Premièrement, elle contient des informations pré-calculées comme, par exemple, une représentation organisée de l’arbre des ports. Sauvegarder certaines données permet de gagner du temps de traitement lors du fonctionnement des modules puisque certains traitements ne seront effectués qu’une seule fois, au premier lancement de CopyPeste, plutôt qu'au lancement de chaque module d'analyse.
+La seconde fonction de la base de donnée est de stocker les résultats des modules d'analyses. Ainsi, les futurs modules d'analyses développés pourront se servir des résultat des précédents sans avoir à les relancer.
+
+Le modèle de données de CopyPeste est une des composantes majeures du projet. Celui-ci devant traiter une
+grande quantité de fichiers, l’architecture de la base est donc primordiale pour assurer la rapidité du traitement. Pour justement assurer la flexibilité de la base, le choix a été fait d’utiliser le système de base de données orientée document MongoDB au travers de la gem Mongoid.
 
 ## Schéma de la base de données
+
+CopyPeste étant un projet orienté recherche, une partie du modèle présenté dans ce document sera amené à fortement changer.
 
 ### Module
 
