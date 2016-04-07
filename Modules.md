@@ -8,14 +8,14 @@ une architecture agent. Cette architecture permet d’être modulable, chaque ty
 aura sa propre manière de fonctionner. Ainsi chaque développeur pourra garder la même
 logique de développement pour chaque type de module.
 
-CopyPeste regroupe à ce jours trois type de modules distinct
+CopyPeste regroupe, à ce jours, trois type de modules distinct
 
 ###  1. Modules d’analyses
 
 Développés en Ruby et à l’aide de la [bibliothèques d’algorithme](https://github.com/CopyPeste/CopyPeste/wiki/Biblioth%C3%A8que-Algorithm), ces modules effectueront
 des analyses sur les codes sources que contient l’arbre des ports d’OpenBSD.
 
-Pour plus de détails : [Modules Algorithm](https://github.com/CopyPeste/CopyPeste/wiki/Modules-algorithm)
+Pour plus de détails : [Modules Algorithme](https://github.com/CopyPeste/CopyPeste/wiki/Modules-algorithm)
 
 ###  2. Modules graphiques
 
