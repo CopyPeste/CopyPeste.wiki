@@ -8,7 +8,7 @@ une architecture agent. Cette architecture permet d’être modulable, chaque ty
 aura sa propre manière de fonctionner. Ainsi chaque développeur pourra garder la même
 logique de développement pour chaque type de module.
 
-CopyPeste regroupe, à ce jours, trois type de modules distinct
+CopyPeste regroupe, à ce jours, trois types de modules distinct:
 
 ###  1. Modules d’analyses
 
