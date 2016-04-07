@@ -12,7 +12,7 @@ CopyPeste repose sur une architecture dite "modulaire". Une telle architecture p
 De son nom courant, "orientée agents", cette architecture se définie par un ensemble d'agents logiciels qui, en plus d'être dotés d'une capacité d'exécution leur étant propre, interagissent et partagent des informations des disponibilités et des objectifs de chacun.
 Les différentes briques de CopyPeste s'articulent donc autour d'un composant principal appelé "Core". Ce dernier permet de mettre en relation l'interface de saisie utilisateur et le reste des briques du projet, à savoir: les modules internes et les modules d'analyse. Notre projet intègre également une base de données et une bibliothèque d'algorithmes afin de mener à bien l'analyse des sources de l'arbre des ports d'OpenBSD.
 
-Pour finir, le [Framework](https://github.com/CopyPeste/CopyPeste/wiki/Framework), les [modules](https://github.com/CopyPeste/CopyPeste/wiki/Modules) et la [bibliothèque](https://github.com/CopyPeste/CopyPeste/wiki/Biblioth%C3%A8que-Algorithm) sont développés de manière à ce que les développeurs/contributeurs souhaitant enrichir l'outil d'analyse,  puissent le faire de manière simple et intuitive.
+Pour finir, le [Framework](https://github.com/CopyPeste/CopyPeste/wiki/Framework), les [modules](https://github.com/CopyPeste/CopyPeste/wiki/Modules) et la [bibliothèque](https://github.com/CopyPeste/CopyPeste/wiki/Biblioth%C3%A8que-Algorithme) sont développés de manière à ce que les développeurs/contributeurs souhaitant enrichir l'outil d'analyse,  puissent le faire de manière simple et intuitive.
 
 ## I. Représentation de l’architecture globale
 
