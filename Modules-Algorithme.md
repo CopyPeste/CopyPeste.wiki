@@ -4,10 +4,10 @@ Ces modules permettent d’effectuer diverses analyses sur l’arbre des ports d
 
 Liste des différents modules d'analyse ainsi que leur état d'avancement.
 
-|Nom | Status | Déscription |
+|Nom | Status | Description |
 |---------------------|--------|-------------|
-|[Find Duplicate Files](#find-duplicate-files)|Optimisation|Ce module a pour but de trouver des fichiers dupliqué|
-|[search project similarity](#duplicated-project)|Développement|Ce module a pour but de calculer le pourcentage de ressemblance entre plusieur projets|
+|[Find Duplicate Files](#find-duplicate-files)|Optimisation|Ce module a pour but de trouver des fichiers dupliqués|
+|[Search project similarity](#duplicated-project)|Développement|Ce module a pour but de calculer le pourcentage de ressemblance entre plusieurs projets|
 |[Find Content Files](#find-content-files)|Développement|Ce module a pour but de vérifier si un morceau de code ce retrouve dans d'autre fichiers|
 
 ***
