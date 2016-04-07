@@ -35,3 +35,5 @@ Description du Fdupes
 ### Diff
 
 Description du Diff
+
+## Utilisation
