@@ -1,4 +1,4 @@
-## Framework
+# Framework
 
 Le Framework sera la partie du projet qui s’occupera de charger en mémoire et d’effectuer la
 liaison entre les différentes sources de données dynamiques de CopyPeste.
