@@ -6,15 +6,12 @@ que ces algorithmes ne soient développés plusieurs fois (dans chaque module en
 plus, les algorithmes sont développés en C pour optimiser le temps de traitement des données, puis
 encapsulé dans du Ruby pour faciliter leurs utilisations.
 
-
 ### Liste des algorithmes présents dans CopyPeste
 
-|Nom|
-|---|
-|[Distance de Levenshtein ](#levenshtein)|
-|[R-sync](#r-sync)|
-|[Fdupes](#fdupes)|
-|[Diff](#diff)|
+* [Distance de Levenshtein ](#levenshtein)
+* [R-sync](#r-sync)
+* [Fdupes](#fdupes)
+* [Diff](#diff)
 
 ***
 
