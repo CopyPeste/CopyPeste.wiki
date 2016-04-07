@@ -61,13 +61,3 @@ Ces dernières sont appelé modules internes et sont lancés depuis un module gr
 La partie CPCore contient les modules, il les embarque au démarrage de CopyPeste. Tous les modules héritent d’un type d’interface, permettant au Core de communiquer avec chaque type de module de leur propre manière. Cet héritage donne au Core une façade de communication avec les modules. L’intérêt étant de pouvoir utiliser les modules sans connaître les détails de fonctionnement interne à chacun.
 
 Chaque type de module a sa propre interface et donc sa propre manière de communiquer. CopyPeste étant un projet R&D (Recherche et Développement) d’autres types de modules pourrons être rajoutés durant la réalisation de notre projet.
-
-## IV. Vue données
-
-Le modèle de données de CopyPeste est une des composantes majeures du projet. Celui-ci devant traiter une
-grande quantité de fichiers, l’architecture de la base est donc primordiale pour assurer la rapidité du traitement.
-Cependant, CopyPeste étant un projet orienté recherche, une partie du modèle présenté dans ce document sera
-amené à fortement changer. Pour justement assurer la flexibilité de la base, le choix
-a été fait d’utiliser le système de base de données orientée document MongoDB. Cependant, MongoDB n’est pas utilisé tel quel dans notre projet mais est encapsulé de la manière MOR, ce qui facilite le développement et l’utilisation de la base.
-
-Voir : [Base de données](https://github.com/CopyPeste/CopyPeste/wiki/Base-de-donn%C3%A9es)
