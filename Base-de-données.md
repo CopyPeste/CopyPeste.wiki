@@ -1,4 +1,4 @@
-## Base de données
+# Base de données
 
 Cette base possèdera deux fonctions principales. Premièrement, elle contiendra des
 informations précalculées comme, par exemple, une représentation organisée de l’arbre des ports
