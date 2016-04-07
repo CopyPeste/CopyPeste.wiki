@@ -11,7 +11,7 @@ encapsulé dans du Ruby pour faciliter leurs utilisations.
 
 |Nom|
 |---|
-|[Levenshtein](#levenshtein)|
+|[Distance de Levenshtein ](#levenshtein)|
 |[R-sync](#r-sync)|
 |[Fdupes](#fdupes)|
 |[Diff](#diff)|
@@ -20,9 +20,9 @@ encapsulé dans du Ruby pour faciliter leurs utilisations.
 
 ## Description des algorithmes utilisés
 
-### Levenshtein
+### Distance de Levenshtein 
 
-Description du lev
+La distance de Levenshtein est une distance mathématique donnant une mesure de la similarité entre deux chaînes de caractères. Elle est égale au nombre minimal de caractères qu'il faut supprimer, insérer ou remplacer pour passer d’une chaîne à l’autre
 
 ### R-sync
 
