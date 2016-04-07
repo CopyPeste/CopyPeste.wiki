@@ -1,4 +1,4 @@
-## Bibliothèque Algorithme
+# Bibliothèque Algorithme
 
 Cette bibliothèque regroupe un ensemble d’algorithmes spécialisé dans le traitement de
 données. Leur but étant de diminuer le temps de développement des futurs modules d’analyse en évitant
