@@ -7,7 +7,7 @@ plus, les algorithmes sont développés en C pour optimiser le temps de traiteme
 encapsulé dans du Ruby pour faciliter leurs utilisations.
 
 
-### Liste des algorithmes présent dans CopyPeste
+### Liste des algorithmes présents dans CopyPeste
 
 |Nom|
 |---|
