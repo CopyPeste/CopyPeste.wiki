@@ -1,8 +1,5 @@
-![Logo](http://i67.tinypic.com/2vvqq9l.png)
-
 # CopyPeste
 ***
-
 
 CopyPeste est un projet de recherche ayant pour objectif d'analyser l'ensemble des sources de l'arbre des ports d’OpenBSD. En effet, il a été constaté qu'il existait un réel manque de visibilité concernant les possibles redondances, duplications ou encore vulnérabilités contenues dans ces sources.
 Afin de réaliser cette recherche, des outils sont développés dans le but de générer des données statistiques sur les sources qui seront analysées. Ces outils d'analyses sont développés et utilisables grâce à un [Framework](https://github.com/CopyPeste/CopyPeste/wiki/Framework) accessible par un mode console.
