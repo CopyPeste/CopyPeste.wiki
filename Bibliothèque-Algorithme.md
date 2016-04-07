@@ -18,7 +18,7 @@ encapsulé dans du Ruby pour faciliter leurs utilisations.
 
 ***
 
-## Description des algorithmes utilisé
+## Description des algorithmes utilisés
 
 ### Levenshtein
 
