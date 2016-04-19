@@ -52,7 +52,3 @@ Ces dernières sont appelé modules internes et sont lancés depuis un module gr
 ## III. Vue Processus
 
 ![Vue processus](http://i66.tinypic.com/2wcqjp5.png)
-
-La partie CPCore contient les modules, il les embarque au démarrage de CopyPeste. Tous les modules héritent d’un type d’interface, permettant au Core de communiquer avec chaque type de module de leur propre manière. Cet héritage donne au Core une façade de communication avec les modules. L’intérêt étant de pouvoir utiliser les modules sans connaître les détails de fonctionnement interne à chacun.
-
-Chaque type de module a sa propre interface et donc sa propre manière de communiquer. CopyPeste étant un projet R&D (Recherche et Développement) d’autres types de modules pourrons être rajoutés durant la réalisation de notre projet.
