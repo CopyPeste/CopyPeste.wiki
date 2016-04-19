@@ -30,5 +30,6 @@ Pour terminer sur les composants externes au projet, notre Framework utilise ég
 ***
 
 En plus des composants externes, CopyPeste peut être divisé en plusieurs composants internes. Tout d'abord, au vu de l'architecture modulaire du projet CopyPeste les principales composantes sont ses [modules](modules). Nous pouvons séparer ces modules en deux catégories. La première constitue les modules chargés dynamiquement ([modules graphiques](Modules-graphiques) et [modules d'analyses](Modules-d'analyses)). La second concerne les modules présent de manière statique dans le framework, tous chargé au lancement de celui-ci ([modules internes](Modules-internes)).
+
 Par ailleurs, le framework de CopyPeste contiendra plusieurs [bibliothèques d’algorithme](bibliothèque-algorithme) permettant de simplifier la création de module d’analyse. Une bibliothèque a déjà été créée permettant d’effectuer des analyses sur des chaines de caractères et une seconde est en préparation permettant d’effectuer divers tri de fichiers.
 
