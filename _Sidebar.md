@@ -2,8 +2,6 @@
 ***
 * [Home](https://github.com/CopyPeste/CopyPeste/wiki)
 * [Framework](https://github.com/CopyPeste/CopyPeste/wiki/Framework)
-  * [Core](https://github.com/CopyPeste/CopyPeste/wiki/Core)
-  * [Les requires dynamiques](https://github.com/CopyPeste/CopyPeste/wiki/CpRequire)
 * [Modules](https://github.com/CopyPeste/CopyPeste/wiki/Modules)
   * [Analyses](https://github.com/CopyPeste/CopyPeste/wiki/Modules-d'analyses)
   * [Graphiques](https://github.com/CopyPeste/CopyPeste/wiki/Modules-graphiques)
