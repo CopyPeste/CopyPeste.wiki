@@ -29,3 +29,68 @@ Ici la description du module
 ## Utilisation
 
 ## Développement
+
+Les modules d'analyses, développés en ruby, se doivent de respecter un certain format afin de pouvoir être chargé correctement par le core.   
+
+Tout d'abord, tous les fichiers composant le module d'analyse doivent se trouver dans le dossier **"CopyPeste/modules/analysis/"**. De plus, le nom du dossier doit être similaire au nom du module d'analyse. Par example le module d'analyse fdf se trouve dans le dossier **"CopyPeste/modules/analysis/fdf/"** et le fichier chargé par le core sera **"CopyPeste/modules/analysis/fdf/fdf.rb"**.
+
+Le fichier chargé par le core doit quant à lui contenir certains éléments essentiel pour son bon fonctionnement.
+
+```ruby
+nameAnalysisModule do
+  description {
+    "This is an analysis module for CopyPeste."
+  }
+
+  author { "Team Algo" }
+
+  usage { "Just run it!" }
+
+  init { module.new() }
+
+  impl {
+  class module
+
+      attr_accessor :options
+      attr_accessor :show
+
+      def initialize
+      @options = {
+          "option1" => {
+            :helper => "Option 1",
+            :allowed => [0, 1],
+            :value => 0
+          },
+          "option2" => {
+            :helper => "Option 2",
+            :allowed => [0, 1],
+            :value => 0
+          }
+        }
+      end
+
+     def run
+     end
+  end
+
+  }
+```
+
+### Les blocks
+
+Les blocks **description**, **authors** et **usage** doivent contenir respcitvement une chaine de caractère avec la description de votre module d'analyse, le nom de ses auteurs et son utilisation. Ces chaines de caractères pourront être affiché au travers de certaines commande au sein du framework.
+
+Le block **init** quant à lui à pour rôle de retourner l'instance de la classe qu'utilisera le core par la suite pour interagir avec le module d'analyse.
+
+Le block **impl** est l'endroit où le développeur peut ajouter le code du module d'analyse. Cet ici que doit se trouver le code de la classe instanciée puis retourné au core dans le block **init**.
+
+### Le lien entre core et module d'analyse
+
+L'instance de la classe retournée dans le block **init** (qui sera utilisée par le core) doit implémentée une base nécessaire à son bon fonctionnement.
+
+Tout d'abord, l'attribut **options** doit être accessible en lecture et écriture. Celui-ci doit contenir le hash représentant les options disponible pour ce module. Chaque option possédera les champs **helper**, **allowed** et **value** équivalent à:
+* helper: une chaine de caractère avec la description de l'option.
+* allowed: une liste des valeurs possible, si la liste est vide toute les valeurs seront acceptées.
+* value: la valeur par défaut ou celle choisi par l'utilisateur au travers du framework.
+
+Par ailleurs, une méthode publique nommée **run** doit être implémentée dans cette même classe. Celle-ci consituera le point d'entrée du module d'analyse lors de son exécution.
