@@ -29,7 +29,7 @@ Pour terminer sur les composants externes au projet, notre Framework utilise ég
 **2. Composants internes**
 ***
 
-En plus des composants externes, CopyPeste peut être divisé en plusieurs gros composants internes:
+En plus des composants externes, CopyPeste peut être divisé en plusieurs composants internes. Tout d'abord, au vu de l'architecture modulaire du projet CopyPeste les principales composantes sont ses [modules](#modules). Nous pouvons séparer ces modules en deux catégories. La première constitue les modules chargés dynamiquement ([modules graphiques](modules-graphique) et [modules d'analyses](modules-d'analyses).
 
 * **Modules d’analyses** : Ces modules permettent d’effectuer diverses analyses sur l’arbre des ports d’OpenBSD. Le FDF (Find Duplicate File) est le premier module de CopyPeste à être développé. Celui-ci permet de trouver les fichiers qui sont en plusieurs exemplaires dans l’arbre des ports. Aujourd’hui, une première version de ce module a été développée et fournit déjà ces premiers résultats.
 
