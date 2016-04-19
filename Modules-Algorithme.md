@@ -1,4 +1,4 @@
-# Modules Algorithme
+# Modules d'analyses
 
 Ces modules permettent d’effectuer diverses analyses sur l’arbre des ports d’OpenBSD.
 
