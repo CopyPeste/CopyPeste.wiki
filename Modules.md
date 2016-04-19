@@ -24,6 +24,6 @@ Pour plus de détails : [Modules graphiques](https://github.com/CopyPeste/CopyPe
 
 ###  3. Modules interne
 
-Les modules internes sont la liste des commandes que l’utilisateur peut utiliser au travers du module graphique.
+Les modules internes sont les fonctionnalités que le Core peut fournir à tous modules graphiques. Ces fonctionnalités correspondent à une liste de commandes qui peuvent être envoyés par un module graphique au core et interprété par ce dernier. Le résultat de cet appel sera par la suite retransmis au module graphique afin que celui-ci puisse formater et afficher, les données reçu, à l'utilisateur.
 
 Pour plus de détails : [Modules internes](https://github.com/CopyPeste/CopyPeste/wiki/Modules-internes)
