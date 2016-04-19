@@ -1,12 +1,5 @@
 # Framework
 
-Le Framework sera la partie du projet qui s’occupera de charger en mémoire et d’effectuer la
-liaison entre les différentes sources de données dynamiques de CopyPeste.
-D’une part, il sera la porte d’entrée de l’utilisateur vers CopyPeste puisqu’il se chargera de lancer la
-console graphique qui permettra à l’utilisateur de communiquer avec les modules d’analyses.
-Pour que la console soit utilisable, le Framework devra également charger en mémoire l’ensemble des
-modules internes au projet. Ces modules pourront également être chargés à la volée (sans avoir besoin
-de redémarrer le Framework) si des modules sont rajoutés par l’utilisateur en cours d’utilisation du
-Framework.
-Pour terminer, le Framework devra charger et exécuter les modules d’analyse demandés par
-l’utilisateur au travers de la console.
+CopyPeste fonctionne sous la forme d'un Framework qui s’occupe de charger en mémoire les différentes entités du projet et d’effectuer la liaison entre ces dernières.
+Tout d'abord, il permet de charger un [modules graphiques](https://github.com/CopyPeste/CopyPeste/wiki/Modules-graphiques)
+ par défaut, celui-ci permettant à l'utilisateur d'interagir  avec les différentes fonctionnalités disponible dans CopyPeste. Ces fonctionnalités, également appelés [modules internes](https://github.com/CopyPeste/CopyPeste/wiki/Modules-internes), sont les commandes, en provenance du module graphique, que le Core du Framework sera en mesure d'interpréter. De plus, c'est au travers de l'exécution de ces modules internes que l'utilisateur pourra lister, configurer, exécuter chaque [modules d'analyses](https://github.com/CopyPeste/CopyPeste/wiki/Modules-d'analyses) disponible au sein du projet CopyPeste.
