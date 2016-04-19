@@ -3,7 +3,7 @@
 * [Home](https://github.com/CopyPeste/CopyPeste/wiki)
 * [Framework](https://github.com/CopyPeste/CopyPeste/wiki/Framework)
 * [Modules](https://github.com/CopyPeste/CopyPeste/wiki/Modules)
-  * [Algorithme](https://github.com/CopyPeste/CopyPeste/wiki/Modules-Algorithme)
+  * [Analyses](https://github.com/CopyPeste/CopyPeste/wiki/Modules-Algorithme)
   * [Framework](https://github.com/CopyPeste/CopyPeste/wiki/Modules-Framework)
 * [Bibliothèque Algorithme](https://github.com/CopyPeste/CopyPeste/wiki/Biblioth%C3%A8que-Algorithme)
 * [Base de données](https://github.com/CopyPeste/CopyPeste/wiki/Base-de-donn%C3%A9es)
