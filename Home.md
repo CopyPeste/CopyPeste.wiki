@@ -17,9 +17,6 @@ Les différentes briques de CopyPeste s'articulent donc autour d'un composant pr
 
 ## II. Composants principaux
 
-
-
-### B. 
 **1. Composants externes**
 ***
 
