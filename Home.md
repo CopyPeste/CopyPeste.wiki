@@ -7,7 +7,7 @@ Afin de réaliser cette recherche, des outils sont développés dans le but de g
 CopyPeste repose sur une architecture dite "modulaire". Une telle architecture présente l'avantage de pouvoir créer, modifier ou supprimer des éléments du projet indépendamment les uns des autres, dans la mesure où ceux-ci n'affectent pas le fonctionnement du reste du projet.
 
 De son nom courant, "orientée agents", cette architecture se définie par un ensemble d'agents logiciels qui, en plus d'être dotés d'une capacité d'exécution leur étant propre, interagissent et partagent des informations des disponibilités et des objectifs de chacun.
-Les différentes briques de CopyPeste s'articulent donc autour d'un composant principal appelé "Core". Ce dernier permet de mettre en relation l'interface de saisie utilisateur et le reste des briques du projet, à savoir: les modules internes et les modules d'analyse. Notre projet intègre également une base de données et une bibliothèque d'algorithmes afin de mener à bien l'analyse des sources de l'arbre des ports d'OpenBSD.
+Les différentes briques de CopyPeste s'articulent donc autour d'un composant principal appelé "Core". Ce dernier permet de mettre en relation l'interface de saisie utilisateur (module graphique) et le reste des briques du projet, à savoir: les modules internes et les modules d'analyse. Notre projet intègre également une base de données et une bibliothèque d'algorithmes afin de mener à bien l'analyse des sources de l'arbre des ports d'OpenBSD.
 
 ## I. Représentation de l’architecture globale
 
@@ -19,10 +19,7 @@ Les différentes briques de CopyPeste s'articulent donc autour d'un composant pr
 
 ###  A. Fonctionnement interne
 
-Le fonctionnement interne de CopyPeste ne possède que deux composantes principales. Tout d’abord, le chargement dynamique de modules. Lors du démarrage du projet, seul un module graphique est chargé en mémoire, c’est-à-dire le module avec lequel un utilisateur communique avec le Framework. Par la suite, chaque commande effectuée par l’utilisateur se fera de manière dynamique, c’est-à-dire qu’un module n’est chargé en mémoire que s’il a besoin d’être exécuté.
-
-La deuxième composante est la communication inter thread. En effet, pour que le module graphique et un module d’analyse puisse fonctionner en même temps, chacun de ces modules est exécuté dans un thread différent. Pourtant, certaines informations données par le module d’analyse doivent être transmis à l’utilisateur comme les erreurs ou le temps restant avant la fin d’un module. De ce fait, un système de communication inter thread est mis en place pour
-permettre ces échanges.
+Le fonctionnement interne de CopyPeste se fait au travers de 4 types d’entités que sont le core, les modules graphiques, internes et d'analyses. Lors du démarrage du projet, le core charge en mémoire (à l'aide de la bibliothèque de chargement dynamique) un module graphique par défaut, c’est-à-dire le module avec lequel un utilisateur interagit avec le Framework. Par la suite, chaque requêtes utilisateur seront formatées selon une syntaxe particulière et transmise au Core. Ce dernier va alors analyser cette requête, transmise sous forme d'un hash ruby, et la comparer au modules internes disponibles (eux-même chargés de manière statique au lancement de CopyPeste). Dans le cas où l'une des commandes existe, le Core va exécuter celle-ci et retourner au module graphique le résultat, au travers d'un hash ruby. Dans le cas où la commande appelée par le module graphique correspond à l'utilisation d'un module d'analyse, le Core va charger dynamiquement ce dernier en mémoire. L'utilisateur sera dans ce cas en mesure de lister et configurer les options du module d'analyse choisi, puis de l'exécuter s'il le souhaite. Au cours de l'exécution d'un module d'analyse, le core lui donnera main jusqu'à ce que son exécution soit finie. Dès lors, le core refera appel au module graphique afin que l'utilisateur puisse de nouveau utiliser une fonctionnalité de CopyPeste.
 
 ### B. Composants principaux
 
