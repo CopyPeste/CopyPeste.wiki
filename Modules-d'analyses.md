@@ -34,7 +34,7 @@ Les modules d'analyses, développés en ruby, se doivent de respecter un certain
 
 Tout d'abord, tous les fichiers composant le module d'analyse doivent se trouver dans le dossier **"CopyPeste/modules/analysis/"**. De plus, le nom du dossier doit être similaire au nom du module d'analyse. Par example le module d'analyse fdf se trouve dans le dossier **"CopyPeste/modules/analysis/fdf/"** et le fichier chargé par le core sera **"CopyPeste/modules/analysis/fdf/fdf.rb"**.
 
-Le fichier chargé par le core doit quant à lui contenir certains éléments essentiel pour son bon fonctionnement.
+Le fichier chargé par le core doit quant à lui contenir certains éléments essentiel pour son bon fonctionnement. Voici un example:
 
 ```ruby
 nameAnalysisModule do
