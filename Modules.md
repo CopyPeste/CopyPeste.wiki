@@ -20,10 +20,10 @@ Pour plus de détails : [Modules d'analyses](https://github.com/CopyPeste/CopyPe
 
 Présenté sous forme d’une console, les modules graphique permettent à l’utilisateur d'interagir avec les modules d’analyse au travers d’une syntaxe particulière. Ils ont la capacité de traiter des commandes comme le lancement et la configuration de modules et permettent de notifier l’utilisateur des actions, résultats et des possibles erreurs provenant du module d’analyse utilisé.
 
-Pour plus de détails : [Modules Framework](https://github.com/CopyPeste/CopyPeste/wiki/Modules-Framework)
+Pour plus de détails : [Modules graphiques](https://github.com/CopyPeste/CopyPeste/wiki/Modules-graphiques)
 
 ###  3. Modules interne
 
 Les modules internes sont la liste des commandes que l’utilisateur peut utiliser au travers du module graphique.
 
-Pour plus de détails : [Modules Framework](https://github.com/CopyPeste/CopyPeste/wiki/Modules-Framework)
+Pour plus de détails : [Modules internes](https://github.com/CopyPeste/CopyPeste/wiki/Modules-internes)
