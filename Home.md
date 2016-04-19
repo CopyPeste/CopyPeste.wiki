@@ -29,17 +29,6 @@ Pour terminer sur les composants externes au projet, notre Framework utilise ég
 **2. Composants internes**
 ***
 
-En plus des composants externes, CopyPeste peut être divisé en plusieurs composants internes. Tout d'abord, au vu de l'architecture modulaire du projet CopyPeste les principales composantes sont ses [modules](modules). Nous pouvons séparer ces modules en deux catégories. La première constitue les modules chargés dynamiquement ([modules graphiques](Modules-graphiques) et [modules d'analyses](Modules-d'analyses)).
-
-* **Modules d’analyses** : Ces modules permettent d’effectuer diverses analyses sur l’arbre des ports d’OpenBSD. Le FDF (Find Duplicate File) est le premier module de CopyPeste à être développé. Celui-ci permet de trouver les fichiers qui sont en plusieurs exemplaires dans l’arbre des ports. Aujourd’hui, une première version de ce module a été développée et fournit déjà ces premiers résultats.
-
-
-* **Modules internes** : Chaque utilisateur du projet peut, s’il le souhaite, y ajouter de nouvelles fonctionnalités.
-Ces dernières sont appelé modules internes et sont lancés depuis un module graphique.
-
-* **Modules graphiques** : Ces modules permettent la communication entre un utilisateur et CopyPeste, d’un côté pour configurer, sélectionner et lancer un module d’analyse, de l’autre pour obtenir des résultats de ce dernier. Le premier module actuellement en développement est le mode console.
-
-* **Chargement dynamique de module** : Pour faciliter l’utilisation du projet et réduire la consommation en mémoire du projet, tout CopyPeste n’est pas chargé au démarrage. Par exemple, les modules d’analyse ne sont chargés qu’après une demande explicite de la part de l’utilisateur. Cette partie du projet a été développé.
-
-* **Bibliothèques d’algorithmes** : Le Framework de CopyPeste contiendra plusieurs bibliothèques d’algorithme permettant de simplifier la création de module d’analyse. Une bibliothèque a déjà été créée permettant d’effectuer des analyses sur des chaines de caractères et une seconde est en préparation permettant d’effectuer divers tri de fichiers.
+En plus des composants externes, CopyPeste peut être divisé en plusieurs composants internes. Tout d'abord, au vu de l'architecture modulaire du projet CopyPeste les principales composantes sont ses [modules](modules). Nous pouvons séparer ces modules en deux catégories. La première constitue les modules chargés dynamiquement ([modules graphiques](Modules-graphiques) et [modules d'analyses](Modules-d'analyses)). La second concerne les modules présent de manière statique dans le framework, tous chargé au lancement de celui-ci ([modules internes](Modules-internes)).
+Par ailleurs, le framework de CopyPeste contiendra plusieurs [bibliothèques d’algorithme](bibliothèque-algorithme) permettant de simplifier la création de module d’analyse. Une bibliothèque a déjà été créée permettant d’effectuer des analyses sur des chaines de caractères et une seconde est en préparation permettant d’effectuer divers tri de fichiers.
 
