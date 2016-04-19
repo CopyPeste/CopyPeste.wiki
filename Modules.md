@@ -22,7 +22,7 @@ Les modules graphiques permettent à l’utilisateur d'interagir avec les module
 
 Pour plus de détails : [Modules graphiques](https://github.com/CopyPeste/CopyPeste/wiki/Modules-graphiques)
 
-###  3. Modules interne
+###  3. Modules internes
 
 Les modules internes sont les fonctionnalités que le Core peut fournir à tous modules graphiques. Ces fonctionnalités correspondent à une liste de commandes qui peuvent être envoyés par un module graphique au core et interprété par ce dernier. Le résultat de cet appel sera par la suite retransmis au module graphique afin que celui-ci puisse formater et afficher, les données reçues, à l'utilisateur.
 
