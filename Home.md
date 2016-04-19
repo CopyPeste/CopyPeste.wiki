@@ -44,7 +44,7 @@ En plus des composants externes, CopyPeste peut être divisé en plusieurs gros 
 
 
 * **Modules internes** : Chaque utilisateur du projet peut, s’il le souhaite, y ajouter de nouvelles fonctionnalités.
-Ces dernières sont appelé modules internes et sont lancés depuis un module graphique. Certains modules sont en cours de développement comme la chargement d’un module en mémoire.
+Ces dernières sont appelé modules internes et sont lancés depuis un module graphique.
 
 * **Modules graphiques** : Ces modules permettent la communication entre un utilisateur et CopyPeste, d’un côté pour configurer, sélectionner et lancer un module d’analyse, de l’autre pour obtenir des résultats de ce dernier. Le premier module actuellement en développement est le mode console.
 
