@@ -49,6 +49,3 @@ Ces dernières sont appelé modules internes et sont lancés depuis un module gr
 
 * **Bibliothèques d’algorithmes** : Le Framework de CopyPeste contiendra plusieurs bibliothèques d’algorithme permettant de simplifier la création de module d’analyse. Une bibliothèque a déjà été créée permettant d’effectuer des analyses sur des chaines de caractères et une seconde est en préparation permettant d’effectuer divers tri de fichiers.
 
-## III. Vue Processus
-
-![Vue processus](http://i66.tinypic.com/2wcqjp5.png)
