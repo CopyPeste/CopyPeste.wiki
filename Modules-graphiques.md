@@ -84,3 +84,7 @@ Le block **init** quant à lui a pour rôle de retourner l'instance de la classe
 Le block **impl** est l'endroit où le développeur peut ajouter le code du module graphique. C'est ici que doit se trouver le code de la classe qui est instanciée puis retourné au core, dans le block **init**.
 
 ### Le lien entre core et module graphique
+
+### Les requires
+
+Du fait que ces modules sont chargés dynamiquement, les chemins d'accès au fichier avec l'utilisation d'un "require_relative" basique peuvent être incorrecte. De ce fait, au même titre que les modules d'analyses, il est nécessaire d'utiliser le [CpRequire](Framework#les-requires-dynamiques). 
