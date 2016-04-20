@@ -26,8 +26,6 @@ Ici la description du module
 
 Ici la description du module
 
-## Utilisation
-
 ## Développement
 
 Les modules d'analyses, développés en ruby, se doivent de respecter un certain format afin de pouvoir être chargé correctement par le core.   
