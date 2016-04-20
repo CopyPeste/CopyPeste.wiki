@@ -22,7 +22,7 @@ Pour ce faire tous modules graphiques ont accès au fonctionnalitées suivantes:
 |exit|0|None|Quitte correctement le Framework CopyPeste.|
 |use_analysis_module|1|[n°1 - nom d'un module]|Sélectionne le modules d'analyses à utiliser.|
 |show_analysis_mod_options|0|None|Affiche les options disponibles correspondant au module d'analyse chargé ainsi que ses informations (aide et valeur actuelle).|
-|set_analysis_mod_options|2|[n°1 - Nom de l'option] [n°2 - Nouvelle valeur]|Edite la valeur d'une option du module d'analyse courant.|
+|set_analysis_mod_options|2|[n°1 - Nom de l'option]  [n°2 - Nouvelle valeur]|Edite la valeur d'une option du module d'analyse courant.|
 |run_analysis_module|0|None|Lance l'exécution du module d'analyse courant et des options selectionnées.|
 
 Le core recevera donc un hash en provenance du module graphique contenant le nom de l'action à réaliser, ainsi qu'une liste de paramètres contenant les potentiels options. Ce hash aura le format suivant:
@@ -35,3 +35,19 @@ hash = {
 ```  
 
 ### Les requires dynamiques
+
+Le projet CopyPeste permettant de chargés des modules de manières dynamiques, les chemins d'accès aux fichiers peuvent être incorrecte. Pour pallier à ce problème, notamment lors du développement de modules d'analyses ou graphiques, une classe **CpRequire** est accessible.
+
+Cette classe permet à tout développeur de modules de spécifier le chemin vers leurs fichier ou bibliothèques utilisé au travers des méthodes suivante:
+
+``` ruby
+CpRequire.modules 'file_path' # Charge tout fichier à partir de CopyPeste/modules/
+CpRequire.libs 'file_path'    # Charge tout fichier à partir de CopyPeste/libs/
+CpRequire.app 'file_path'     # Charge tout fichier à partir de CopyPeste/app/
+CpRequire.config 'file_path'  # Charge tout fichier à partir de CopyPeste/config/
+```
+
+Une variable contenant le chemin absolue vers la racine du projet est également disponible:
+``` ruby
+CpRequire.base_path
+```
