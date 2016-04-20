@@ -43,3 +43,44 @@ Tout d'abord, tous les fichiers composant le module graphiques doivent se trouve
 La localisation de ce dossier des modules graphiques peut être parametré dans le fichier de configuration du Framework (**CopyPeste/config/framework/default.yml**) dans la variable **modules/graphics/dir**. Sa valeur par défaut, comme vu précédement, est "**/modules/graphics/**".
 
 Le fichier chargé par le core doit quant à lui contenir certains éléments essentiel pour son bon fonctionnement. Voici un example:
+
+```ruby
+nameGraphicalModule do
+  description {
+    "This is a console mode graphical module for CopyPeste."
+  }
+
+  author { "Team Framework" }
+
+  usage { "Just run it!" }
+
+  init { module.new() }
+
+  impl {
+  class module
+
+     def initialize
+     end
+
+     def loop
+     end
+
+     def running?
+     end
+
+     def exec
+     end
+  end
+
+  }
+```
+
+### Les blocks
+
+Les blocks **description**, **authors** et **usage** doivent contenir respectivement une chaîne de caractère avec la description de votre module graphique, le nom de ses auteurs et son utilisation. Ces chaines de caractères pourront être affiché au travers de certaines commande au sein du framework.
+
+Le block **init** quant à lui a pour rôle de retourner l'instance de la classe qu'utilisera le core par la suite pour interagir avec le module graphique.
+
+Le block **impl** est l'endroit où le développeur peut ajouter le code du module graphique. C'est ici que doit se trouver le code de la classe qui est instanciée puis retourné au core, dans le block **init**.
+
+### Le lien entre core et module graphique
