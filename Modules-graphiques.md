@@ -112,7 +112,7 @@ Cette méthode prendra en paramètre un hash contenant la requête à traité. C
 
 Une fois reçu, le module graphique pourra réaliser le traitement nécessaire afin de répondre au demandes du core ou des modules d'analyses.
 
-Pour finir, une méthode running? devra être implémenté par les modules graphiques. Cette méthode sera utilisé par le core pour déterminer si l'utilisateur à demandé la fermeture du framework CopyPeste ou non. Cette méthode devra retourner la valeur `true` ou `false`.
+Pour finir, une méthode **running?** devra être implémenté par les modules graphiques. Cette méthode sera utilisé par le core pour déterminer si l'utilisateur à demandé la fermeture du framework CopyPeste ou non. Cette méthode devra retourner la valeur `true` ou `false`.
 
 ### Les requires
 
