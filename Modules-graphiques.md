@@ -57,20 +57,20 @@ nameGraphicalModule do
   init { module.new() }
 
   impl {
-  class module
+    class module
 
-     def initialize
-     end
+       def initialize
+       end
 
-     def loop
-     end
+       def loop
+       end
 
-     def running?
-     end
+       def running?
+       end
 
-     def exec
-     end
-  end
+       def exec
+       end
+    end
 
   }
 ```
