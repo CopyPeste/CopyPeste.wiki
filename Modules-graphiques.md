@@ -38,8 +38,8 @@ Cette commande aura pour effet de proposer à l'utilisateur un prompt. Le module
 
 Les modules graphiques, développés en ruby, se doivent de respecter un certain format afin de pouvoir être chargé correctement par le core.
 
-Tout d'abord, tous les fichiers composant le module graphiques doivent se trouver dans le dossier "CopyPeste/modules/graphics/". De plus, le nom du dossier doit être similaire au nom du module d'analyse. Par exemple le module graphique console_mode se trouve dans le dossier "CopyPeste/modules/graphics/console_mode/" et le fichier chargé par le core sera "CopyPeste/modules/graphics/console_mode/console_mode.rb".
+Tout d'abord, tous les fichiers composant le module graphiques doivent se trouver dans le dossier "**CopyPeste/modules/graphics/**". De plus, le nom du dossier doit être similaire au nom du module d'analyse. Par exemple le module graphique console_mode se trouve dans le dossier "**CopyPeste/modules/graphics/console_mode/**" et le fichier chargé par le core sera "**CopyPeste/modules/graphics/console_mode/console_mode.rb**".
 
-La localisation de ce dossier des modules graphiques peut être parametré dans le fichier de configuration du Framework (CopyPeste/config/framework/default.yml) dans la variable modules/graphics/dir. Sa valeur par défaut, comme vu précédement, est "/modules/graphics/".
+La localisation de ce dossier des modules graphiques peut être parametré dans le fichier de configuration du Framework (**CopyPeste/config/framework/default.yml**) dans la variable **modules/graphics/dir**. Sa valeur par défaut, comme vu précédement, est "**/modules/graphics/**".
 
 Le fichier chargé par le core doit quant à lui contenir certains éléments essentiel pour son bon fonctionnement. Voici un example:
