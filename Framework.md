@@ -11,4 +11,27 @@ Le fonctionnement interne de CopyPeste se fait au travers de 4 types d’entité
 
 ### Core
 
+Afin de fonctionner, le framework CopyPeste utilise son élément principale, appelé core. Cette entité du projet permet en effet, comme expliquer précédement, de recevoir les interactions utilisateurs provenant du module graphique et de les traitées.
+
+Pour ce faire tous modules graphiques ont accès au fonctionnalitées suivantes:
+
+|Action|Nombre de paramètres|paramètres|Description|
+|:---:|:---:|:---:|:---:|
+|help|0|None|Affiche les fonctionnalitées implémentées pour ce module graphique.|
+|list_analysis_modules|0|None|Liste les modules d'analyses disponibles.|
+|exit|0|None|Quitte correctement le Framework CopyPeste.|
+|use_analysis_module|1|[n°1 - nom d'un module]|Sélectionne le modules d'analyses à utiliser.|
+|show_analysis_mod_options|0|None|Affiche les options disponibles correspondant au module d'analyse chargé ainsi que ses informations (aide et valeur actuelle).|
+|set_analysis_mod_options|2|[n°1 - Nom de l'option] [n°2 - Nouvelle valeur]|Edite la valeur d'une option du module d'analyse courant.|
+|run_analysis_module|0|None|Lance l'exécution du module d'analyse courant et des options selectionnées.|
+
+Le core recevera donc un hash en provenance du module graphique contenant le nom de l'action à réaliser, ainsi qu'une liste de paramètres contenant les potentiels options. Ce hash aura le format suivant:
+
+``` ruby
+hash = {
+  :cmd => "nom de l'action",
+  :opts => []
+}
+```  
+
 ### Les requires dynamiques
