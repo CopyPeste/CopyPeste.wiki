@@ -42,7 +42,7 @@ Du fait que chacun de ces module interne sont une extension de la classe Command
 * **cmd**: Contient la chaine de caractère avec le nom du module interne appelé par le module graphique.
 * **opts**: Contient une liste des options que l'utilisateur a associé à la la variable **cmd**.
 * **graph_com**: Cet objet contient les méthodes nécessaire au formatage des hashs qui seront destiné à être envoyé au [module graphique](modules-graphiques).
-* **core_state**: Cet objet contient l'état actuel du core. Il permet de conserver des valeurs persistente entre chaques appel de modules internes.
+* **core_state**: Cet objet contient l'état actuel du core. Il permet de conserver des valeurs persistente entre chaques appel de modules internes (cf. **CopyPeste/app/core/core_state.rb**).
 * **update_core_state**: Ce booléen permet, dans le cas où il est initialiser à la valeur `true` dans la méthode **init** du module interne, de spécifier que le core_state a été update. Par conséquent le core doit en sauvegarder sa nouvelle version.
 
 
