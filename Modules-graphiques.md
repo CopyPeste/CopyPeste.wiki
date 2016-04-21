@@ -9,19 +9,19 @@ Liste des différents modules graphiques disponibles.
 |:---:|:-------:|
 |Console |Ce module graphique (chargé par défaut) offre à l'utilisateur un shell CopyPeste.|
 
-## Description des différents module
+## Description des différents modules
 
 ### Le mode console
 
-Le module graphique "console", est l'interface utilisateur proposé par défaut pour le Framework CopyPeste. Ce modules graphique développé par l'équipe du projet CopyPeste, est parametré dans le fichier de configuration du Framework (**CopyPeste/config/framework/default.yml**), dans la variable **modules/graphics/defaults** avec la valeur "**console_mode/console_mode.rb**".
+Le module graphique "console" est l’interface utilisateur proposée par défaut pour le Framework CopyPeste. Ce module graphique développé par l’équipe du projet CopyPeste, est paramétré dans le fichier de configuration du Framework (**CopyPeste/config/framework/default.yml**), dans la variable **modules/graphics/defaults** avec la valeur "**console_mode/console_mode.rb**".
 
-Dans le cas où le fichier de configuration par défaut est utilisé, cette interface utilisateur peut-être utilisé en exécutant la commande suivante dans un terminal:
+Dans le cas où le fichier de configuration par défaut est utilisé, cette interface utilisateur peut-être utilisée en exécutant la commande suivante dans un terminal:
 
 ```bash
 ruby copy_peste.rb
 ```
 
-Cette commande aura pour effet de proposer à l'utilisateur un prompt. Le module graphique attendra alors une commande utilisateur.
+Cette commande aura pour effet de proposer à l’utilisateur un prompt. Le module graphique attendra alors une commande utilisateur.
 
 |Commande|paramètre(s)|Description|
 |---|----|-----------|
@@ -36,13 +36,13 @@ Cette commande aura pour effet de proposer à l'utilisateur un prompt. Le module
 
 ## Développement
 
-Les modules graphiques, développés en ruby, se doivent de respecter un certain format afin de pouvoir être chargé correctement par le core.
+Les modules graphiques, développés en ruby, se doivent de respecter un certain format afin de pouvoir être chargés correctement par le core.
 
-Tout d'abord, tous les fichiers composant le module graphiques doivent se trouver dans le dossier "**CopyPeste/modules/graphics/**". De plus, le nom du dossier doit être similaire au nom du module d'analyse. Par exemple le module graphique console_mode se trouve dans le dossier "**CopyPeste/modules/graphics/console_mode/**" et le fichier chargé par le core sera "**CopyPeste/modules/graphics/console_mode/console_mode.rb**".
+Tout d’abord, tous les fichiers composant le module graphique doivent se trouver dans le dossier "**CopyPeste/modules/graphics/**". De plus, le nom du dossier doit être similaire au nom du module d’analyse. Par exemple le module graphique console_mode se trouve dans le dossier "**CopyPeste/modules/graphics/console_mode/**" et le fichier chargé par le core sera "**CopyPeste/modules/graphics/console_mode/console_mode.rb**".
 
-La localisation de ce dossier des modules graphiques peut être parametré dans le fichier de configuration du Framework (**CopyPeste/config/framework/default.yml**) dans la variable **modules/graphics/dir**. Sa valeur par défaut, comme vu précédement, est "**/modules/graphics/**".
+La localisation de ce dossier des modules graphiques peut être paramétrée dans le fichier de configuration du Framework (**CopyPeste/config/framework/default.yml**) dans la variable **modules/graphics/dir**. Sa valeur par défaut, comme vu précédemment, est "**/modules/graphics/**".
 
-Le fichier chargé par le core doit quant à lui contenir certains éléments essentiel pour son bon fonctionnement. Voici un example:
+Le fichier chargé par le core doit quant à lui contenir certains éléments essentiels pour son bon fonctionnement. Voici un exemple:
 
 ```ruby
 nameGraphicalModule do
@@ -77,17 +77,17 @@ nameGraphicalModule do
 
 ### Les blocks
 
-Les blocks **description**, **authors** et **usage** doivent contenir respectivement une chaîne de caractère avec la description de votre module graphique, le nom de ses auteurs et son utilisation. Ces chaines de caractères pourront être affiché au travers de certaines commande au sein du framework.
+Les blocks **description**, **authors** et **usage** doivent contenir respectivement une chaîne de caractère avec la description de votre module graphique, le nom de ses auteurs et son utilisation. Ces chaines de caractères pourront être affichées au travers de certaines commandes au sein du framework.
 
-Le block **init** quant à lui a pour rôle de retourner l'instance de la classe qu'utilisera le core par la suite pour interagir avec le module graphique.
+Le block **init** quant à lui a pour rôle de retourner l’instance de la classe qu’utilisera le core par la suite pour interagir avec le module graphique.
 
-Le block **impl** est l'endroit où le développeur peut ajouter le code du module graphique. C'est ici que doit se trouver le code de la classe qui est instanciée puis retourné au core, dans le block **init**.
+Le block **impl** est l’endroit où le développeur peut ajouter le code du module graphique. C’est ici que doit se trouver le code de la classe qui est instanciée puis retournée au core, dans le block **init**.
 
 ### Le lien entre core et module graphique
 
-L'instance de la classe retournée dans le block init (qui sera utilisée par le core) doit implémentée trois méthodes publiques, nécessaires à son bon fonctionnement.
+L’instance de la classe retournée dans le block init (qui sera utilisée par le core) doit implémenter trois méthodes publiques, nécessaires à son bon fonctionnement.
 
-Tout d'abord, une méthode **loop** devra être crée. Celle-ci sera appelé par le core afin de réaliser l'affichage et récupérer les interactions utilisateurs. En effet, cette méthode doit retourner un hash contenant les informations sur l'action que le core doit réaliser. Ce hash devra être formaté comme suit:
+Tout d’abord, une méthode **loop** devra être créée. Celle-ci sera appelée par le core afin de réaliser l’affichage et récupérer les interactions utilisateurs. En effet, cette méthode doit retourner un hash contenant les informations sur l’action que le core doit réaliser. Ce hash devra être formaté comme suit:
 
 ``` ruby
 hash = {
@@ -95,10 +95,10 @@ hash = {
   :opts => []
 }
 ``` 
-Ce hash devra contenir le nom d'une des commandes implémentées par le [core](framework#core), sous la forme d'une chaîne de caractère. De plus, les potentiels options associées à cette commande se trouverons dans une liste.
+Ce hash devra contenir le nom d’une des commandes implémentées par le [core](framework#core), sous la forme d’une chaîne de caractère. De plus, les potentielles options associées à cette commande se trouveront dans une liste.
 
-D'autres part, cette même classe devra fournir au core une méthode **exec**. Le but de cette commande est de pouvoir interpréter différentes requêtes provenant du core mais également des modules d'analyses.
-Cette méthode prendra en paramètre un hash contenant la requête à traité. Ces hash reçu seront formaté selon le principe suivant:
+D’autre part, cette même classe devra fournir au core une méthode **exec**. Le but de cette commande est de pouvoir interpréter différentes requêtes provenant du core mais également des modules d’analyses.
+Cette méthode prendra en paramètre un hash contenant la requête à traiter. Ces hash reçus seront formatés selon le principe suivant:
 
 |Code|source|type|Description|hash|
 |:---:|:---:|:---:|:---:|:---:|
@@ -110,10 +110,10 @@ Cette méthode prendra en paramètre un hash contenant la requête à traité. C
 |21|module d'analyse (2)|information (1)|Réception d'un message informatif provenant d'un module d'analyse.|`{:code => code, :data {:output => Information}}`|
 |22|module d'analyse (2)|erreur (2)|Réception d'une erreur provenant d'un module d'analyse.|`{:code => code, :data {:error_code => code_d'erreur, :error_msg => Message_d'erreur}}`|
 
-Une fois reçu, le module graphique pourra réaliser le traitement nécessaire afin de répondre au demandes du core ou des modules d'analyses.
+Une fois reçu, le module graphique pourra réaliser le traitement nécessaire afin de répondre aux demandes du core ou des modules d’analyses.
 
-Pour finir, une méthode **running?** devra être implémenté par les modules graphiques. Cette méthode sera utilisé par le core pour déterminer si l'utilisateur à demandé la fermeture du framework CopyPeste ou non. Cette méthode devra retourner la valeur `true` ou `false`.
+Pour finir, une méthode **running?** devra être implémenté par les modules graphiques. Cette méthode sera utilisée par le core pour déterminer si l’utilisateur a demandé la fermeture du framework CopyPeste ou non. Cette méthode devra retourner la valeur `true` ou `false`.
 
 ### Les requires
 
-Du fait que ces modules sont chargés dynamiquement, les chemins d'accès au fichier avec l'utilisation d'un "require_relative" basique peuvent être incorrecte. De ce fait, au même titre que les modules d'analyses, il est nécessaire d'utiliser le [CpRequire](Framework#les-requires-dynamiques). 
+Du fait que ces modules sont chargés dynamiquement, les chemins d’accès au fichier avec l’utilisation d’un "require_relative" basique peuvent être incorrects. De ce fait, au même titre que les modules d’analyses, il est nécessaire d’utiliser le [CpRequire](Framework#les-requires-dynamiques). 
