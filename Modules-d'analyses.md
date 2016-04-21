@@ -80,7 +80,7 @@ nameAnalysisModule do
 
 Les blocks **description**, **authors** et **usage** doivent contenir respectivement une chaîne de caractère avec la description de votre module d’analyse, le nom de ses auteurs et son utilisation. Ces chaines de caractères pourront être affichées au travers de certaines commandes au sein du framework.
 
-Le block **init** quant à lui a pour rôle de retourner l’instance de la classe qu’utilisera le core par la suite pour interagir avec le module d’analyse.
+Le block **init** quant à lui a pour rôle de retourner l’instance de la classe qu’utilisera le core, par la suite, pour interagir avec le module d’analyse.
 
 Le block **impl** est l’endroit où le développeur peut ajouter le code du module d’analyse. C’est ici que doit se trouver le code de la classe qui est instanciée puis retournée au core, dans le block **init**.
 
@@ -93,7 +93,7 @@ Tout d’abord, l’attribut **options** doit être accessible en lecture et éc
 * allowed: une liste des valeurs possible, si la liste est vide toute les valeurs seront acceptées.
 * value: la valeur par défaut ou celle choisie par l’utilisateur au travers du framework.
 
-L’attribut **show**, également accessible en lecture et écriture, contiendra le Proc permettant au module d’analyse de demander au module d’analyse d’afficher un message. Cet appel se faisant comme suit:
+L’attribut **show**, également accessible en lecture et écriture, contiendra le `Proc` (ruby) permettant au module d’analyse de demander au module graphique d’afficher un message. Cet appel se faisant comme suit:
 
 ```ruby
 @show.call "Mon message"
