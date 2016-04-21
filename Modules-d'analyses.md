@@ -2,7 +2,7 @@
 
 Ces modules permettent d’effectuer diverses analyses sur l’arbre des ports d’OpenBSD.
 
-Liste des différents modules d'analyse ainsi que leur état d'avancement.
+Liste des différents modules d’analyse ainsi que leur état d’avancement.
 
 |Nom | Status | Description |
 |---------------------|--------|-------------|
@@ -28,13 +28,13 @@ Ici la description du module
 
 ## Développement
 
-Les modules d'analyses, développés en ruby, se doivent de respecter un certain format afin de pouvoir être chargé correctement par le core.   
+Les modules d’analyses, développés en ruby, se doivent de respecter un certain format afin de pouvoir être chargés correctement par le core.   
 
-Tout d'abord, tous les fichiers composant le module d'analyse doivent se trouver dans le dossier **"CopyPeste/modules/analysis/"**. De plus, le nom du dossier doit être similaire au nom du module d'analyse. Par exemple le module d'analyse fdf se trouve dans le dossier **"CopyPeste/modules/analysis/fdf/"** et le fichier chargé par le core sera **"CopyPeste/modules/analysis/fdf/fdf.rb"**.
+Tout d’abord, tous les fichiers composant le module d’analyse doivent se trouver dans le dossier **"CopyPeste/modules/analysis/"**. De plus, le nom du dossier doit être similaire au nom du module d’analyse. Par exemple, le module d’analyse fdf se trouve dans le dossier **"CopyPeste/modules/analysis/fdf/"** et le fichier chargé par le core sera **"CopyPeste/modules/analysis/fdf/fdf.rb"**.
 
-La localisation de ce dossier des modules d'analyses peut être parametré dans le fichier de configuration du Framework (**CopyPeste/config/framework/default.yml**) dans la variable **modules/analysis/dir**. Sa valeur par défaut, comme vu précédement, est **"/modules/analysis/"**.
+La localisation de ce dossier des modules d’analyses peut être paramétrée dans le fichier de configuration du Framework (**CopyPeste/config/framework/default.yml**) dans la variable **modules/analysis/dir**. Sa valeur par défaut, comme vue précédemment, est **"/modules/analysis/"**.
 
-Le fichier chargé par le core doit quant à lui contenir certains éléments essentiel pour son bon fonctionnement. Voici un example:
+Le fichier chargé par le core doit quant à lui contenir certains éléments essentiels pour son bon fonctionnement. Voici un exemple:
 
 ```ruby
 nameAnalysisModule do
@@ -78,28 +78,28 @@ nameAnalysisModule do
 
 ### Les blocks
 
-Les blocks **description**, **authors** et **usage** doivent contenir respectivement une chaîne de caractère avec la description de votre module d'analyse, le nom de ses auteurs et son utilisation. Ces chaines de caractères pourront être affiché au travers de certaines commande au sein du framework.
+Les blocks **description**, **authors** et **usage** doivent contenir respectivement une chaîne de caractère avec la description de votre module d’analyse, le nom de ses auteurs et son utilisation. Ces chaines de caractères pourront être affichées au travers de certaines commandes au sein du framework.
 
-Le block **init** quant à lui a pour rôle de retourner l'instance de la classe qu'utilisera le core par la suite pour interagir avec le module d'analyse.
+Le block **init** quant à lui a pour rôle de retourner l’instance de la classe qu’utilisera le core par la suite pour interagir avec le module d’analyse.
 
-Le block **impl** est l'endroit où le développeur peut ajouter le code du module d'analyse. C'est ici que doit se trouver le code de la classe qui est instanciée puis retourné au core, dans le block **init**.
+Le block **impl** est l’endroit où le développeur peut ajouter le code du module d’analyse. C’est ici que doit se trouver le code de la classe qui est instanciée puis retournée au core, dans le block **init**.
 
-### Le lien entre core et module d'analyse
+### Le lien entre core et module d’analyse
 
-L'instance de la classe retournée dans le block **init** (qui sera utilisée par le core) doit implémentée une base nécessaire à son bon fonctionnement.
+L’instance de la classe retournée dans le block **init** (qui sera utilisée par le core) doit implémenter une base nécessaire à son bon fonctionnement.
 
-Tout d'abord, l'attribut **options** doit être accessible en lecture et écriture. Celui-ci doit contenir le hash représentant les options disponible pour ce module. Chaque option possédera les champs **helper**, **allowed** et **value** équivalent à:
-* helper: une chaîne de caractère avec la description de l'option.
+Tout d’abord, l’attribut **options** doit être accessible en lecture et écriture. Celui-ci doit contenir le hash représentant les options disponibles pour ce module. Chaque option possédera les champs **helper**, **allowed** et **value** équivalent à:
+* helper: une chaîne de caractère avec la description de l’option.
 * allowed: une liste des valeurs possible, si la liste est vide toute les valeurs seront acceptées.
-* value: la valeur par défaut ou celle choisi par l'utilisateur au travers du framework.
+* value: la valeur par défaut ou celle choisie par l’utilisateur au travers du framework.
 
-L'attribut **show**, également accessible en lecture et écriture, contiendra le Proc permettant au module d'analyse de demander au module d'analyse d'afficher un message. Cette appel se faisant comme suis:
+L’attribut **show**, également accessible en lecture et écriture, contiendra le Proc permettant au module d’analyse de demander au module d’analyse d’afficher un message. Cet appel se faisant comme suit:
 
 ```ruby
 @show.call "Mon message"
 ```
-Par ailleurs, une méthode publique nommée **run** doit être implémentée dans cette même classe. Celle-ci constituera le point d'entrée du module d'analyse lors de son exécution.
+Par ailleurs, une méthode publique nommée **run** doit être implémentée dans cette même classe. Celle-ci constituera le point d’entrée du module d’analyse lors de son exécution.
 
 ### Les requires
 
-Du fait que ces modules sont chargés dynamiquement, les chemins d'accès au fichier avec l'utilisation d'un "require_relative" basique peuvent être incorrecte. De ce fait, au même titre que les modules graphiques, il est nécessaire d'utiliser le [CpRequire](Framework#les-requires-dynamiques). 
+Du fait que ces modules sont chargés dynamiquement, les chemins d’accès au fichier avec l’utilisation d’un "require_relative" basique peuvent être incorrects. De ce fait, au même titre que les modules graphiques, il est nécessaire d’utiliser le [CpRequire](Framework#les-requires-dynamiques). 
