@@ -13,7 +13,7 @@ Le fonctionnement interne de CopyPeste se fait au travers de 4 types d’entité
 
 Afin de fonctionner, le framework CopyPeste utilise son élément principale, appelé core. Cette entité du projet permet en effet, comme expliquer précédement, de recevoir les interactions utilisateurs provenant du module graphique et de les traitées.
 
-Pour ce faire tous modules graphiques ont accès au fonctionnalitées suivantes:
+Pour ce faire tous modules graphiques ont accès au fonctionnalitées (également appelées [modules internes](modules-internes) suivantes:
 
 |Action|Nombre de paramètres|paramètres|Description|
 |:---:|:---:|:---:|:---:|
