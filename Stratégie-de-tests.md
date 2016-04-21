@@ -61,7 +61,7 @@ Le test de stabilité aura pour but de vérifier qu’un module est correctement
 celui-ci consistera à injecter des données aléatoires dans le programme (fuzzing), et si le programme échoue (en plantant ou en générant une ou plusieurs erreurs) cela indiquera que le module testé n’est pas prêt à être intégré.    
 
 **Critère de démarrage**  
-Ce test pourra être lancé dès que la première version d'un module sera terminé.  
+Ce test pourra être lancé dès que la première version d'un module sera terminée.  
 
 **Critères de passage/échec**  
 Le test de stabilité sera validé lorsque le module ou la partie modifiée, ne se stop pas ou ne génère pas d'erreurs et donne des résultats cohérents.  
@@ -84,7 +84,7 @@ Le test de stabilité sera validé lorsque le module ou la partie modifiée, ne 
 
 La majorité de Copypeste est développée dans le langage Ruby. De ce fait, le système de test est inclus dans l’arborescence du projet. Ce choix a été fait pour respecter une norme répandue dans la conception de logiciels Ruby.  
 CopyPeste ne possède donc pas de “repository de tests” au sens strict du terme, mais chaque dossier de nos arborescences, Framework et modules d’analyses, contient son propre dossier de test. Lorsque les tests ont besoin d’arguments en entrée, textes ou fichiers, ils sont disponibles dans un sous dossier, qui est inclus dans le dossier test, nommé “specs”. Le système de test peut être exécuté de manière automatique depuis la racine du projet.
-Les bibliothèques d’algorithmes sont principalement réalisée en langage C, mais elle respecte tout de même l'organisation. En effet, chacune des fonctionnalités offertes par la bibliothèque est encapsulée en Ruby. Ce choix a été fait dans l’optique de faciliter la mise en place et l’utilisation du système de test.  
+Les bibliothèques d’algorithmes sont principalement réalisées en langage C, mais elle respecte tout de même l'organisation. En effet, chacune des fonctionnalités offertes par la bibliothèque est encapsulée en Ruby. Ce choix a été fait dans l’optique de faciliter la mise en place et l’utilisation du système de test.  
 
 ### Gestion de rejets/erreurs
 
@@ -96,7 +96,7 @@ Les projets réalisés en Ruby comportent généralement un ou plusieurs Rakefil
 ```shell 
 $> rake script_name 
 ```
-Cucumber a été choisis car celui-ci est évolutif, open sources et permet d’avoir une syntaxe d’affichage générique propre à chaque utilisateur qui pourra ainsi définir sa langue.  
+Cucumber a été choisi, car celui-ci est évolutif, open sources et permet d’avoir une syntaxe d’affichage générique propre à chaque utilisateur qui pourra ainsi définir sa langue.  
 
 ### Outils pour les tests de performance
 
