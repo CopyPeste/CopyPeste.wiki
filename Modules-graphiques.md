@@ -15,7 +15,7 @@ Liste des différents modules graphiques disponibles.
 
 Le module graphique "console" est l’interface utilisateur proposée par défaut pour le Framework CopyPeste. Ce module graphique développé par l’équipe du projet CopyPeste, est paramétré dans le fichier de configuration du Framework (**CopyPeste/config/framework/default.yml**), dans la variable **modules/graphics/defaults** avec la valeur "**console_mode/console_mode.rb**".
 
-Dans le cas où le fichier de configuration par défaut est utilisé, cette interface utilisateur peut-être utilisée en exécutant la commande suivante dans un terminal:
+Dans le cas où le fichier de configuration par défaut est utilisé, cette interface utilisateur peut-être chargée en exécutant la commande suivante dans un terminal:
 
 ```bash
 ruby copy_peste.rb
