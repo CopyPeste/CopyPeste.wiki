@@ -1,6 +1,6 @@
 # Modules
 
-CopyPeste est basé sur un système Framework, l’intérêt étant de pouvoir être
+CopyPeste est basé sur un système de Framework modulaire. L’intérêt de celui-ci est de pouvoir être
 générique à la recherche dans l’arbre des ports et surtout de laisser la possibilité à d’autres
 développeurs de participer au projet.
 Pour laisser l’opportunité de rajouter des fonctionnalités facilement, notre programme a
