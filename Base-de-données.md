@@ -56,19 +56,7 @@ informations sur les extensions du système sans avoir à parcourir l’arbre de
 
 ### Scoring
 
-`File {  // Stockage des fichiers de l'arbre des ports, non changés`
-  `id`
-  `path`
-`}`
-
-`Scoring { // Stockage des résultats de module, le nom peut être différent`
-   `module: 'Fdf',                              // nom du module`
-   `options: 'ce que le mec a tapé',  // option permettant de savoir ce que veulent dire les résultats`
-   `timestamps: 201605311650,      // timestamp permettant de savoir quand le module a été lancé`
-   `type: "array",                               // type de résultat à afficher - peut être graph, list ou array`
-   `header: ["left", "right", "score"],   // titre des différentes colonnes de l'array`
-   `references: [File, File, nil],          // Dans quelle collection chercher les informations de la colonne `
-   `// explique comment passer d'une reference à une valeur numérique ou textuelle`
-   `transformation: [->(ref, id) { ref.find(id).path }, ->(ref, id) { ref.find(id).pa\  th }, ->(ref, v) { "#{v}%"}],`
-   `rows: [[15646, 26464, 28], [654864, 35443, 3], [5648, 648, 5]]  // données à mettre dans le tableau`
-`}`
+> File {  // Stockage des fichiers de l'arbre des ports, non changés
+>   id
+>   path
+> }
