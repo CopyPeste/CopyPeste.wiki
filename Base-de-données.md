@@ -55,8 +55,3 @@ informations sur les extensions du système sans avoir à parcourir l’arbre de
 ***
 
 ### Scoring
-
-> File {  // Stockage des fichiers de l'arbre des ports, non changés
->   id
->   path
-> }
