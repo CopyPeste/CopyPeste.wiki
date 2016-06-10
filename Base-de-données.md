@@ -59,3 +59,15 @@ informations sur les extensions du système sans avoir à parcourir l’arbre de
 Le scoring est utilisé pour enregistrer dans la basse de données les résultats d’un module de manière standardisé pour pouvoir les récupérer sous formes différentes formes (PDF, …).
 
 Le scoring utilise la collection [File](https://github.com/CopyPeste/CopyPeste/wiki/Base-de-donn%C3%A9es#file) ainsi que sa propre collection.
+
+|Nom du champ|Exemple|Description|
+|------------|-------|-----------|
+|module|'FDF'|nom du module|
+|options|'options définis'|options du module|
+|timestamps|201605311650|date de lancement du module|
+|type|"array"|forme des résultats à afficher. Valeur disponible : graph / list / array|
+|header|["left", "right", "score"]|nom des différentes colonnes de l'array|
+|references|[File, File, nil]||
+|transformation|[->(ref, id) { ref.find(id).path }, ->(ref, id) { ref.find(id).pa\  th }, ->(ref, v) { "#{v}%"}]|opération à effectuer sur les colonnes de l'arrays afin d'afficher les données|
+|rows|[[15646, 26464, 28], [654864, 35443, 3], [5648, 648, 5]]|données présente dans l'array selon le header. Ici deux fichiers et leurs taux de ressemblance|
+
