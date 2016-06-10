@@ -68,6 +68,6 @@ Le scoring utilise la collection [File](https://github.com/CopyPeste/CopyPeste/w
 |type|"array"|Forme des résultats à afficher. Valeur disponible : graph / list / array|
 |header|["left", "right", "score"]|Nom des différentes colonnes de l'array|
 |references|[File, File, nil]||
-|transformation|[->(ref, id) { ref.find(id).path }, ->(ref, id) { ref.find(id).pa\  th }, ->(ref, v) { "#{v}%"}]|Opération à effectuer sur les colonnes de l'arrays afin d'afficher les données|
+|transformation|[{ ref.find(id).path }, { ref.find(id).path }, { "#{v}%"}]|Opération à effectuer sur les colonnes de l'arrays afin d'afficher les données|
 |rows|[15646, 26464, 28], [654864, 35443, 3], [5648, 648, 5]|Données présente dans l'array selon le header. Ici deux fichiers et leurs taux de ressemblance|
 
