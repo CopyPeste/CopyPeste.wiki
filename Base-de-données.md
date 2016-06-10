@@ -55,3 +55,7 @@ informations sur les extensions du système sans avoir à parcourir l’arbre de
 ***
 
 ### Scoring
+
+Le scoring est utilisé pour enregistrer dans la basse de données les résultats d’un module de manière standardisé pour pouvoir les récupérer sous formes différentes formes (PDF, …).
+
+Le scoring utilise la collection File ainsi que sa propre collection.
