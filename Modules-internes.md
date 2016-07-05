@@ -10,7 +10,13 @@ Ces modules ont pour vocation à être implémentés par l'équipe du projet Cop
 
 Les modules internes, développés en ruby, se doivent de respecter un certain format afin de pouvoir être interagir correctement avec le core.
 
-Tout d'abord, le fichier composant le module interne doit se trouver dans le dossier "**CopyPeste/lib/copy_peste/command/**", par souci de clarté.
+Tout d'abord, le fichier composant le module interne doit se trouver dans le dossier "**CopyPeste/lib/copy_peste/command/**", par souci de clarté. Dans le cas où le module nécessiterait d'être découpé en plusieurs fichiers, un dossier portant le même nom que la commande peut être crée dans **CopyPeste/lib/copy_peste/command/**.
+Par exemple, le module interne "use_analysis_module.rb" localisé dans **CopyPeste/lib/copy_peste/command/**, pourra permettre la création du dossier "use_analysis_module" localisé dans **CopyPeste/lib/copy_peste/command/**.
+Les fichiers ".rb", crée et localisé dans ce dossier pourront être charger dans le fichier principale du module interne de la manière suivante:
+
+``` ruby
+require File.join(CopyPeste::Require::Path.copy_peste, 'command/NOM_DU_MODULE_INTERNE/FICHIER_A_REQUIRE.rb')
+```
 
 Ces modules internes fonctionnent en étant "extend" par la classe Command (**CopyPeste/lib/copy_peste/command.rb**). Le module interne doit donc être un module ruby construit de la manière suivante:
 
