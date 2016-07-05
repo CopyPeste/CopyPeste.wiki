@@ -21,10 +21,6 @@ module Name
 
   def init
   end
-
-  def self.extended(mod)
-    mod.type << :name
-  end
 end
 ```
 
