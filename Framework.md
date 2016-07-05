@@ -36,18 +36,20 @@ hash = {
 
 ### Les requires dynamiques
 
-Le projet CopyPeste permettant de charger des modules de manières dynamiques, les chemins d’accès aux fichiers peuvent être incorrects. Pour pallier à ce problème, notamment lors du développement de modules d’analyses ou graphiques, une classe **CpRequire** est accessible.
+Le projet CopyPeste permettant de charger des modules de manières dynamiques, les chemins d’accès aux fichiers peuvent être incorrects. Pour pallier à ce problème, notamment lors du développement de modules d’analyses ou graphiques, un module **Require** est accessible (**CopyPeste/lib/copy_peste/require.rb** et **CopyPeste/lib/copy_peste/require/**).
 
 Cette classe permet à tout développeur de modules de spécifier le chemin vers leurs fichiers ou bibliothèques utilisé au travers des méthodes suivantes:
 
 ``` ruby
-CpRequire.modules 'file_path' # Charge tout fichier à partir de CopyPeste/modules/
-CpRequire.libs 'file_path'    # Charge tout fichier à partir de CopyPeste/libs/
-CpRequire.app 'file_path'     # Charge tout fichier à partir de CopyPeste/app/
-CpRequire.config 'file_path'  # Charge tout fichier à partir de CopyPeste/config/
+CopyPeste::Require::Path.root       # Retourne le chemin vers CopyPeste/lib/
+CopyPeste::Require::Path.copy_peste # Retourne le chemin vers CopyPeste/copy_peste/
+CopyPeste::Require::Path.algorithms # Retourne le chemin vers CopyPeste/algorithms/
+CopyPeste::Require::Path.public     # Retourne le chemin vers CopyPeste/public/
+CopyPeste::Require::Path.analysis   # Retourne le chemin vers CopyPeste/public/modules/analysis/
+CopyPeste::Require::Path.graphics   # Retourne le chemin vers CopyPeste/public/modules/graphics/
 ```
+C'est donc au travers de ces méthodes qu'il est possible de réaliser des requires de manière dynamique. Cela peut par exemple prendre la forme suivante, dans le cas où nous souhaiterions inclure l'algorithme "sort_file" dans notre module d'analyse:
 
-Une variable contenant le chemin absolue vers la racine du projet est également disponible:
 ``` ruby
-CpRequire.base_path
+require File.join(CopyPeste::Require::Path.algorithms, 'sort_file')
 ```
