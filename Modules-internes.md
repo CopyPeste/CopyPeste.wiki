@@ -10,9 +10,9 @@ Ces modules ont pour vocation à être implémentés par l'équipe du projet Cop
 
 Les modules internes, développés en ruby, se doivent de respecter un certain format afin de pouvoir être interagir correctement avec le core.
 
-Tout d'abord, le fichier composant le module interne doit se trouver dans le dossier "**CopyPeste/app/commands/**", par souci de clarté.
+Tout d'abord, le fichier composant le module interne doit se trouver dans le dossier "**CopyPeste/lib/copy_peste/command/**", par souci de clarté.
 
-Ces modules internes fonctionnent en étant "extend" par la classe Command (**CopyPeste/app/commands/command.rb**). Le module interne doit donc être un module ruby construit de la manière suivante:
+Ces modules internes fonctionnent en étant "extend" par la classe Command (**CopyPeste/lib/copy_peste/command.rb**). Le module interne doit donc être un module ruby construit de la manière suivante:
 
 ``` ruby
 module Name
@@ -33,7 +33,6 @@ end
 Comme vous pouvez le constater, les modules internes doivent implémenter 3 méthodes afin de fonctionner correctement:
 * **run**: contiens le code à exécuter lors de l'appel de la fonctionnalité.
 * **init**: cette méthode sera appelée avant l'appel de la méthode run, elle permet donc d'initialiser les variables nécessaires à son bon fonctionnement.
-* **self.extended**: cette méthode de classe permet d'associer à chaque module interne un type. Il est uniquement nécessaire de modifier le nom du symbole.
 
 ### Les attributs disponibles
 
