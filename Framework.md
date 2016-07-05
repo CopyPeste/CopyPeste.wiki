@@ -41,8 +41,9 @@ Le projet CopyPeste permettant de charger des modules de manières dynamiques, l
 Cette classe permet à tout développeur de modules de spécifier le chemin vers leurs fichiers ou bibliothèques utilisé au travers des méthodes suivantes:
 
 ``` ruby
-CopyPeste::Require::Path.root       # Retourne le chemin vers CopyPeste/lib/
-CopyPeste::Require::Path.copy_peste # Retourne le chemin vers CopyPeste/copy_peste/
+CopyPeste::Require::Path.root       # Retourne le chemin vers CopyPeste/
+CopyPeste::Require::Path.base       # Retourne le chemin vers CopyPeste/lib/
+CopyPeste::Require::Path.copy_peste # Retourne le chemin vers CopyPeste/lib/copy_peste/
 CopyPeste::Require::Path.algorithms # Retourne le chemin vers CopyPeste/algorithms/
 CopyPeste::Require::Path.public     # Retourne le chemin vers CopyPeste/public/
 CopyPeste::Require::Path.analysis   # Retourne le chemin vers CopyPeste/public/modules/analysis/
