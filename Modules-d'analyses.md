@@ -102,4 +102,4 @@ Par ailleurs, une méthode publique nommée **run** doit être implémentée dan
 
 ### Les requires
 
-Du fait que ces modules sont chargés dynamiquement, les chemins d’accès au fichier avec l’utilisation d’un "require_relative" basique peuvent être incorrects. De ce fait, au même titre que les modules graphiques, il est nécessaire d’utiliser le [CpRequire](Framework#les-requires-dynamiques). 
+Du fait que ces modules sont chargés dynamiquement, les chemins d’accès au fichier avec l’utilisation d’un "require_relative" basique peuvent être incorrects. De ce fait, au même titre que les modules graphiques, il est nécessaire d’utiliser le [Require](Framework#les-requires-dynamiques) spécifique à CopyPeste. 
