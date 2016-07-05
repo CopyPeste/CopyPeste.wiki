@@ -18,7 +18,7 @@ Le module graphique "console" est l’interface utilisateur proposée par défau
 Dans le cas où le fichier de configuration par défaut est utilisé, cette interface utilisateur peut-être chargée en exécutant la commande suivante dans un terminal:
 
 ```bash
-ruby copy_peste.rb
+./bin/copy_peste
 ```
 
 Cette commande aura pour effet de proposer à l’utilisateur un prompt. Le module graphique attendra alors une commande utilisateur.
