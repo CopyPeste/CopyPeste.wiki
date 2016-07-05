@@ -33,7 +33,6 @@ Comme vous pouvez le constater, les modules internes doivent implémenter 3 mét
 ### Les attributs disponibles
 
 Du fait que chacun de ces modules internes est une extension de la classe Command, certains attributs sont disponibles:
-* **available_cmd**: Cette variable de classe est un hash associant les noms de modules internes à leurs modules ruby.
 * **cmd**: Contiens la chaine de caractère avec le nom du module interne appelé par le module graphique.
 * **opts**: Contiens une liste des options que l'utilisateur a associées à la variable **cmd**.
 * **graph_com**: Cet objet contient les méthodes nécessaires au formatage des hashs qui seront destinés à être envoyé au [module graphique](modules graphiques).
