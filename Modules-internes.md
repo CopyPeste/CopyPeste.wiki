@@ -46,7 +46,5 @@ Du fait que chacun de ces modules internes est une extension de la classe Comman
 * **opts**: Contiens une liste des options que l'utilisateur a associées à la variable **cmd**.
 * **graph_com**: Cet objet contient les méthodes nécessaires au formatage des hashs qui seront destinés à être envoyé au [module graphique](modules graphiques).
 * **core_state**: Cet objet contient l'état actuel du core. Il permet de conserver des valeurs persistantes entre chaque appel de modules internes (cf. **CopyPeste/lib/copy_peste/core/core_state.rb**).
-**init** du module interne, de spécifier que le core_state a été update. Par conséquent, le core doit en sauvegarder sa nouvelle version.
-
 
  
