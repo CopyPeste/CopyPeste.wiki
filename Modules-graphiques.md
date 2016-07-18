@@ -68,6 +68,13 @@ nameGraphicalModule do
 
        def exec
        end
+       
+       def get_events
+       end
+
+       def set_debug_mode(bool)
+       end
+
     end
 
   }
