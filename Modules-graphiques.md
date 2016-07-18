@@ -102,7 +102,7 @@ hash = {
 ``` 
 Ce hash devra contenir le nom d’une des commandes implémentées par le [core](framework#core), sous la forme d’une chaîne de caractère. De plus, les potentielles options associées à cette commande se trouveront dans une liste.
 
-Par la suite, le core executera respectivement la méthode **set_debug_mode** et **get_events**. La première servira à spécifier au module graphique, par l'envoie d'un booléen, si l'affichage des messages de debug (de type "info") doivent être fait. La seconde devra retourner au core un hash contenant l'évenement associé au nom du modules internes executé lors de sa réalisation.
+Par la suite, le core executera respectivement la méthode **set_debug_mode** et **get_events**. La première servira à spécifier au module graphique, par l'envoi d'un booléen, si l'affichage des messages de debug (de type "info") doivent être fait. La seconde devra retourner au core un hash contenant l'évenement associé au nom du modules internes executé, lors de sa réalisation.
 Par exemple, voice le hash retourné par le module graphique "mode console":
 
 ``` ruby
