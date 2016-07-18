@@ -30,6 +30,12 @@ module Name
 
   def init
   end
+
+  module_function
+
+  def helper
+    "Aim of your command."
+  end
 end
 ```
 
@@ -38,6 +44,7 @@ end
 Comme vous pouvez le constater, les modules internes doivent implémenter 3 méthodes afin de fonctionner correctement:
 * **run**: contiens le code à exécuter lors de l'appel de la fonctionnalité.
 * **init**: cette méthode sera appelée avant l'appel de la méthode run, elle permet donc d'initialiser les variables nécessaires à son bon fonctionnement.
+* **helper**: cette méthode est rendu accessible au module interne **help** et permet de retourner une chaine de caractère expliquant le but de votre commmande. Cette dernière sera affiché lors de l'execution du module interne help.
 
 ### Les attributs disponibles
 
