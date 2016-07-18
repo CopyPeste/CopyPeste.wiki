@@ -90,7 +90,7 @@ Le block **impl** est l’endroit où le développeur peut ajouter le code du mo
 
 ### Le lien entre core et module graphique
 
-L’instance de la classe retournée dans le block init (qui sera utilisée par le core) doit implémenter trois méthodes publiques, nécessaires à son bon fonctionnement.
+L’instance de la classe retournée dans le block init (qui sera utilisée par le core) doit implémenter cinq méthodes publiques, nécessaires à son bon fonctionnement.
 
 Tout d’abord, une méthode **loop** devra être créée. Celle-ci sera appelée par le core afin de réaliser l’affichage et récupérer les interactions utilisateurs. En effet, cette méthode doit retourner un hash contenant les informations sur l’action que le core doit réaliser. Ce hash devra être formaté comme suit:
 
@@ -101,6 +101,21 @@ hash = {
 }
 ``` 
 Ce hash devra contenir le nom d’une des commandes implémentées par le [core](framework#core), sous la forme d’une chaîne de caractère. De plus, les potentielles options associées à cette commande se trouveront dans une liste.
+
+Par la suite, le core executera respectivement la méthode **set_debug_mode** et **get_events**. La première servira à spécifier au module graphique, par l'envoie d'un booléen, si l'affichage des messages de debug (de type "info") doivent être fait. La seconde devra retourner au core un hash contenant l'évenement associé au nom du modules internes executé lors de sa réalisation.
+Par exemple, voice le hash retourné par le module graphique "mode console":
+
+``` ruby
+events_to_command = {
+    "exit" => "exit",
+    "help" => "help",
+    "lam" => "list_analysis_modules",
+    "set_opts" => "set_analysis_mod_options",
+    "show_opts" => "show_analysis_mod_options",
+    "use" => "use_analysis_module",
+    "run" => "run_analysis_module"
+    }
+```
 
 D’autre part, cette même classe devra fournir au core une méthode **exec**. Le but de cette commande est de pouvoir interpréter différentes requêtes provenant du core mais également des modules d’analyses.
 Cette méthode prendra en paramètre un hash contenant la requête à traiter. Ces hash reçus seront formatés selon le principe suivant:
