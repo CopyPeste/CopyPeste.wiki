@@ -30,7 +30,7 @@ Ici la description du module
 
 Les modules d’analyses, développés en ruby, se doivent de respecter un certain format afin de pouvoir être chargés correctement par le core.   
 
-Tout d’abord, tous les fichiers composant le module d’analyse doivent se trouver dans le dossier **"CopyPeste/modules/analysis/"**. De plus, le nom du dossier doit être similaire au nom du module d’analyse. Par exemple, le module d’analyse fdf se trouve dans le dossier **"CopyPeste/public/modules/analysis/fdf/"** et le fichier chargé par le core sera **"CopyPeste/public/modules/analysis/fdf/fdf.rb"**.
+Tout d’abord, tous les fichiers composant le module d’analyse doivent se trouver dans le dossier **"CopyPeste/public/modules/analysis/"**. De plus, le nom du dossier doit être similaire au nom du module d’analyse. Par exemple, le module d’analyse fdf se trouve dans le dossier **"CopyPeste/public/modules/analysis/fdf/"** et le fichier chargé par le core sera **"CopyPeste/public/modules/analysis/fdf/fdf.rb"**.
 
 Le fichier chargé par le core doit quant à lui contenir certains éléments essentiels pour son bon fonctionnement. Voici un exemple:
 
