@@ -1,7 +1,7 @@
 ### CopyPeste Wiki Pages
 ***
 [English](en-home)
-* [Framework]en-framework)
+* [Framework](en-framework)
 * [Modules](en-modules)
   * [Analyses](en-analyses-modules)
   * [UI](en-graphical-modules)
