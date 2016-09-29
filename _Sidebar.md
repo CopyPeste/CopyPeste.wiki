@@ -7,7 +7,7 @@ English
   * [Analyses](https://github.com/CopyPeste/CopyPeste/wiki/en-Analysis-modules)
   * [UI](https://github.com/CopyPeste/CopyPeste/wiki/en-UI-modules)
   * [Internals](https://github.com/CopyPeste/CopyPeste/wiki/en-Internal-modules)
-* [Bibliothèque Algorithme](https://github.com/CopyPeste/CopyPeste/wiki/en-Algorithms-library)
+* [Algorithms library](https://github.com/CopyPeste/CopyPeste/wiki/en-Algorithms-library)
 * [Database](https://github.com/CopyPeste/CopyPeste/wiki/en-Database)
 * [Testing strategy](https://github.com/CopyPeste/CopyPeste/wiki/en-Testing-strategy)
 
