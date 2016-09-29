@@ -1,7 +1,7 @@
 ### CopyPeste Wiki Pages
 ***
 English
-* [Home](https://github.com/CopyPeste/CopyPeste/en-wiki)
+* [Home](https://github.com/CopyPeste/CopyPeste/wiki/en-Home)
 * [Framework](https://github.com/CopyPeste/CopyPeste/wiki/en-Framework)
 * [Modules](https://github.com/CopyPeste/CopyPeste/wiki/en-Modules)
   * [Analyses](https://github.com/CopyPeste/CopyPeste/wiki/en-Analysis-modules)
@@ -13,7 +13,7 @@ English
 
 ***
 Français
-* [Home](https://github.com/CopyPeste/CopyPeste/fr-wiki)
+* [Home](https://github.com/CopyPeste/CopyPeste/wiki/fr-Accueil)
 * [Framework](https://github.com/CopyPeste/CopyPeste/wiki/fr-Framework)
 * [Modules](https://github.com/CopyPeste/CopyPeste/wiki/fr-Modules)
   * [Analyses](https://github.com/CopyPeste/CopyPeste/wiki/fr-Modules-d'analyses)
