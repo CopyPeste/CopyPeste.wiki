@@ -16,7 +16,7 @@
 * [Modules](fr-modules)
   * [Analyses](fr-analyses-modules)
   * [Graphiques](fr-ui-modules)
-  * [Internes](fr-modules-internes)
+  * [Internes](fr-internal-modules)
 * [Bibliothèque Algorithme](fr-algorithms-libraries)
 * [Base de données](fr-database)
 * [Stratégie de test](fr-testing-strategy)
