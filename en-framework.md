@@ -20,22 +20,21 @@ While an analysis module is running, the flow is controlled by it and not the co
 
 ### Core
 
-Afin de fonctionner, le framework CopyPeste utilise son élément principal, appelé core. Cette entité du projet permet en effet, comme expliquer précédemment, de recevoir les interactions utilisateurs provenant du module graphique et de les traiter.
+CopyPeste's core, centric element of the modularity, is consequently named 'the core' in the documentation. This entity handles the interactions with the user through a [ui module](en-ui-modules) and then execute them.
 
-Pour ce faire tous modules graphiques ont accès aux fonctionnalités fournies par le core (également appelées [modules internes](modules-internes)) suivantes:
+This behaviour gives the ui modules access to the functionalities of the [internal modules](en-internal-modules) listed under (it may not be fully up to date). Also, it's up to the UI module to implement any interface for them.
 
-|Action|Nombre de paramètres|paramètres|Description|
+|Action|Number of parameters|Parameters|Description|
 |:---:|:---:|:---:|:---:|
-|help|0|None|Affiche les fonctionnalitées implémentées pour ce module graphique.|
-|list_analysis_modules|0|None|Liste les modules d'analyses disponibles.|
-|exit|0|None|Quitte correctement le Framework CopyPeste.|
-|use_analysis_module|1|[n°1 - nom d'un module]|Sélectionne le modules d'analyses à utiliser.|
-|show_analysis_mod_options|0|None|Affiche les options disponibles correspondant au module d'analyse chargé ainsi que ses informations (aide et valeur actuelle).|
-|set_analysis_mod_options|2|[n°1 - Nom de l'option]  [n°2 - Nouvelle valeur]|Edite la valeur d'une option du module d'analyse courant.|
-|run_analysis_module|0|None|Lance l'exécution du module d'analyse courant et des options selectionnées.|
+|help|0|None|List the functionalities available for the ui module.|
+|list_analysis_modules|0|None|List available analysis modules.|
+|exit|0|None|Exit CopyPeste.|
+|use_analysis_module|1|[n°1 - module name]|Loads an analysis module.|
+|show_analysis_mod_options|0|None|List the options (and their values) of the loaded analysis module.|
+|set_analysis_mod_options|2|[n°1 - Option name]  [n°2 - New option value]|Edits the value of an option for the current analysis module.|
+|run_analysis_module|0|None|Starts the execution of the loaded analysis module.|
 
-Le core recevra donc un hash en provenance du module graphique contenant le nom de l’action à réaliser, ainsi qu’une liste de paramètres contenant les potentielles options. Ce hash aura le format suivant:
-
+The core will then receive an object emitted from the ui module containing the actions to perform, along side the parameters set. As an overview of the full documentation related to this part available [here](en-ui-modules#link-between-core-and-ui-module), the transmitted object looks like :  
 ``` ruby
 hash = {
   :cmd => "nom de l’action",
@@ -43,9 +42,10 @@ hash = {
 }
 ```  
 
-### Les requires dynamiques
+### Dynamic requires
 
-Le projet CopyPeste permettant de charger des modules de manières dynamiques, les chemins d’accès aux fichiers peuvent être incorrects. Pour pallier à ce problème, notamment lors du développement de modules d’analyses ou graphiques, un module **Require** est accessible (**CopyPeste/lib/copy_peste/require.rb** et **CopyPeste/lib/copy_peste/require/**).
+CopyPeste, loading modules dynamically, it breaches Ruby's loading methods. Thus, path to files may be incorrect. Therefore, a [Require module]() (as a Ruby module, not a CopyPeste one) that handles the path finding for your code is available when developing a custom module.
+
 
 Cette classe permet à tout développeur de modules de spécifier le chemin vers leurs fichiers ou bibliothèques utilisé au travers des méthodes suivantes:
 
