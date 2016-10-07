@@ -8,7 +8,6 @@
   * [Internals](en-internal-modules)
 * [Algorithms library](en-algorithms-libraries)
 * [Database](en-database)
-* [Testing strategy](en-testing-strategy)
 
 ***
 [Français](fr-home)
@@ -19,4 +18,3 @@
   * [Internes](fr-internal-modules)
 * [Bibliothèque Algorithme](fr-algorithms-libraries)
 * [Base de données](fr-database)
-* [Stratégie de test](fr-testing-strategy)
