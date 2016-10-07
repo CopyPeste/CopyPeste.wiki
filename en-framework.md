@@ -37,7 +37,7 @@ This behaviour gives the ui modules access to the functionalities of the [intern
 The core will then receive an object emitted from the ui module containing the actions to perform, along side the parameters set. As an overview of the full documentation related to this part available [here](en-ui-modules#link-between-core-and-ui-module), the transmitted object looks like :  
 ``` ruby
 hash = {
-  :cmd => "nom de l’action",
+  :cmd => "action's name",
   :opts => []
 }
 ```  
@@ -46,19 +46,17 @@ hash = {
 
 CopyPeste, loading modules dynamically, it breaches Ruby's loading methods. Thus, path to files may be incorrect. Therefore, a [Require module]() (as a Ruby module, not a CopyPeste one) that handles the path finding for your code is available when developing a custom module.
 
-
-Cette classe permet à tout développeur de modules de spécifier le chemin vers leurs fichiers ou bibliothèques utilisé au travers des méthodes suivantes:
-
+This Ruby module allows the modules-developer to specify the path to its files used, via the following methods, to require them programmatically:   
 ``` ruby
-CopyPeste::Require::Path.root       # Retourne le chemin vers CopyPeste/
-CopyPeste::Require::Path.base       # Retourne le chemin vers CopyPeste/lib/
-CopyPeste::Require::Path.copy_peste # Retourne le chemin vers CopyPeste/lib/copy_peste/
-CopyPeste::Require::Path.algorithms # Retourne le chemin vers CopyPeste/algorithms/
-CopyPeste::Require::Path.public     # Retourne le chemin vers CopyPeste/public/
-CopyPeste::Require::Path.analysis   # Retourne le chemin vers CopyPeste/public/modules/analysis/
-CopyPeste::Require::Path.graphics   # Retourne le chemin vers CopyPeste/public/modules/graphics/
+CopyPeste::Require::Path.root       # Gives the path to CopyPeste/
+CopyPeste::Require::Path.base       # Gives the path to CopyPeste/lib/
+CopyPeste::Require::Path.copy_peste # Gives the path to CopyPeste/lib/copy_peste/
+CopyPeste::Require::Path.algorithms # Gives the path to CopyPeste/algorithms/
+CopyPeste::Require::Path.public     # Gives the path to CopyPeste/public/
+CopyPeste::Require::Path.analysis   # Gives the path to CopyPeste/public/modules/analysis/
+CopyPeste::Require::Path.graphics   # Gives the path to CopyPeste/public/modules/graphics/
 ```
-C'est donc au travers de ces méthodes qu'il est possible de réaliser des requires de manière dynamique. Cela peut par exemple prendre la forme suivante, dans le cas où nous souhaiterions inclure l'algorithme "sort_file" dans notre module d'analyse:
+As an example, here the way a developer could require the 'sort_file' algorithm in an analysis module: 
 
 ``` ruby
 require File.join(CopyPeste::Require::Path.algorithms, 'sort_file')
