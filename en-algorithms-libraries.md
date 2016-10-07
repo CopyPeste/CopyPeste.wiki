@@ -25,10 +25,8 @@ We use it in CopyPeste to check the duplication of files.
 
 ### Fdupes
 
-Fdupes est un algorithme qui scan les dossiers donnés pour trouver des fichiers dupliqués. Il dispose de plusieurs options, comme par exemple lister, supprimer ou remplacer les fichiers dupliqués. Il compare d'abord les tailles de fichiers, ensuite une signature MD5 partiel puis complète et termine sur une comparaison byte à byte.
-Cet algorithme nous sert à comparer les fichiers afin de savoir si leurs contenus sont parfaitement identiques.
-
+Fdupes is an algorithm scanning les data folders to find the duplicated files. It offers several options, like to list, remove or replace the duplicated files. It first compares the sizes of the files and then create partial MD5, then compare byte by byte. This algorithm helps us to find 100% duplicated files.
 
 ### Diff
 
-Diff est un algorithme qui compare les fichiers ligne par ligne. Nous nous en sommes inspirés pour créer notre propre version, celle-ci réalise une comparaison mot à mot pour chaque ligne et une comparaison de la ligne avec les autres lignes du fichier. Cela nous permettra par la suite de pouvoir connaître le pourcentage de similitude sur le contenu de deux fichiers
+Diff is an algorithm that compare line by line the files. It allows us to calculate a percentage of duplications among the lines of the files.
