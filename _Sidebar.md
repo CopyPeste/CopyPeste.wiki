@@ -4,7 +4,7 @@
 * [Framework](en-framework)
 * [Modules](en-modules)
   * [Analyses](en-analyses-modules)
-  * [UI](en-graphical-modules)
+  * [UI](en-ui-modules)
   * [Internals](en-internal-modules)
 * [Algorithms library](en-algorithms-libraries)
 * [Database](en-database)
