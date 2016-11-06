@@ -9,65 +9,76 @@ grande quantité de fichiers, l’architecture de la base est donc primordiale p
 
 ## Schéma de la base de données
 
-CopyPeste étant un projet orienté recherche, une partie du modèle présenté dans ce document sera amené à fortement changer.
+La base de données est utilisées au travers de MongoId et les différents model la composant sont accessible dans `lib/copy_peste/models/`
 
-### Module
-
-Contiens la liste des modules installés dans le Framework.
-
-|Nom du champ|Type|Description|
-|------------|----|-----------|
-|Name|Chaine de caractères|Nom du module|
-|Desc|Chaine de caractères|Description du module permettant à l’utilisateur de comprendre son utilité.|
-|iDate|Date|Date d’installation|
-|uDate|Date|Date de dernière mise à jour|
-|url|Chaine de caractères|Url du dépôt git qui contient le module|
-|_id|MongoID|Id unique pour chaque document|
-
-***
-
-### File
+### FileSystem
 
 Cette collection est la représentation simplifiée d’un fichier contenu dans l’arbre des ports. Elle permettra aux modules d’obtenir des informations sur un fichier sans avoir besoin de l’ouvrir ou d’effectuer des calculs sur celui-ci.
 
 |Nom du champ|Type|Description|
 |------------|----|-----------|
-|Name|Chaine de caractères|Nom du fichier|
-|Path|Chaine de caractères|Localisation du fichier dans l’ordinateur. Permet de le retrouver facilement s’il nécessite une analyse approfondie|
-|Ext|MongoID d’extension|ID de l’extension. Permet de retrouver l’extension du fichier ainsi que tous les fichiers possédant la même extension que celui-ci|
-|Size|Entier|Taille du fichier. Elle est stockée pour éviter de la calculer à chaque analyse|
-|_id|MongoID|Id unique pour chaque document|
+|name|String|Nom du fichier|
+|path|String|Localisation du fichier dans l’ordinateur. Permet de le retrouver facilement s’il nécessite une analyse approfondie|
+|ext|BSON::ObjectId|ID de l’extension. Permet de retrouver l’extension du fichier ainsi que tous les fichiers possédant la même extension que celui-ci|
+|size|Integer|Taille du fichier. Elle est stockée pour éviter de la calculer à chaque analyse|
 
 ***
 
 ### Extension
 
-Liste des extensions contenues dans l’arbre des ports. Elle permettra aux modules d’obtenir des
+Liste des extensions contenues dans l’arbre des ports. Elle permet aux modules d’obtenir des
 informations sur les extensions du système sans avoir à parcourir l’arbre des ports.
 
 |Nom du champ|Type|Description|
 |------------|----|-----------|
-|Name|Chaine de caractères|Nom de l’extension (exemple: “c”, “cpp”)|
-|files|Tableau de MongoID de fichiers|Tableau permettant d’obtenir la liste des fichiers possédant l’extension courante|
-|sim|Tableau de MongoID d’extension|Tableau permettant d’obtenir une liste d’extension similaire à l’extension courante (“.h” et “.hh” par exemple)|
-|_id|MongoID|Id unique pour chaque document|
+|name|String|Nom de l’extension (exemple: “c”, “cpp”)|
+|files|Bson::Objectid Array|Tableau permettant d’obtenir la liste des fichiers possédant l’extension courante|
 
 ***
 
-### Scoring
+### AnalyseResult
 
-Le scoring est utilisé pour enregistrer dans la basse de données les résultats d’un module de manière standardisé pour pouvoir les récupérer sous formes différentes formes (PDF, …).
+Ce model est utilisé pour enregistrer dans la base de données les résultats d’un module de manière standardisé. L’intérêt est ensuite de pour pouvoir les récupérer sous formes de PDF via la commande generate_result ou de pouvoir accéder à ces résultats via un autre module.
 
-Le scoring peut utiliser la collection [File](https://github.com/CopyPeste/CopyPeste/wiki/Base-de-donn%C3%A9es#file) en plus de sa propre collection.
-
-|Nom du champ|Exemple|Description|
+|Nom du champ|Type|Description|
 |------------|-------|-----------|
-|module|'FDF'|Nom du module|
-|options|'options définis'|Options du module|
-|timestamps|201605311650|Date de lancement du module|
-|type|"array"|Forme des résultats à afficher. Valeurs disponibles : graph / list / array|
-|header|["left", "right", "score"]|Nom des différentes colonnes de l'array|
-|references|[File, File, nil]|Où trouver les données si elles existent déjà|
-|transformation|[{ ref.find(id).path }, { ref.find(id).path }, { "#{v}%"}]|Opération à effectuer sur les colonnes de l'arrays afin d'afficher les données|
-|rows|[15646, 26464, 28], [654864, 35443, 3], [5648, 648, 5]|Données présente dans l'array selon le header. Ici deux fichiers et leurs taux de ressemblance|
+|module_name|String|Nom du module|
+|options|Hash|Options utilisés lors de l'exécution du module|
+|created_at|Mongoid::Timestamps|Date de lancement du module|
+|results|Array|Liste des résultats à afficher|
 
+Le champ results peut accepter plusieurs résultats différent:
+
+#### ArrayResult
+
+|Nom du champ|Type|Description|
+|------------|-------|-----------|
+|header|Array|Liste des titres des colonnes|
+|rows|Array of Array|Liste des données du tableau, chaque entrée représentant une ligne|
+|title|String| Optionnel. Titre du tableau|
+
+#### TextResult
+
+|Nom du champ|Type|Description|
+|------------|-------|-----------|
+|text|String|Texte à afficher|
+
+## Results insertion
+
+Un AnalyseResult est passé en paramètre au lancement de chaque module d'analyse:
+```
+ar = AnalyseResult.new
+...
+@core_state.analysisModule.run ar
+```
+
+Les différents résultats peuvent ensuite être ajouté dans un AnalyseResult de la manière suivante:
+
+```
+def run(ar)
+  ar.add_text(text: "#{N} files analysed")
+  ar.add_array(header: ["Extension", "Duplication number"], rows: [["c", 123], ... ["hh", 654]], title: "Duplication per extension")
+end
+```
+
+Il n'est ensuite pas nécessaire d’appeler la méthode ar.save! puisque le framework s'en chargera à la fin de l'exécution du module.
