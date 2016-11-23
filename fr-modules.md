@@ -11,7 +11,7 @@ CopyPeste regroupe, à ce jour, trois types de modules distincts:
 
 ###  1. Modules d’analyses
 
-Développés en Ruby et à l’aide de la [bibliothèques d’algorithme](https://github.com/CopyPeste/CopyPeste/wiki/fr-algorithms-librairies), ces modules effectuent
+Développés en Ruby et à l’aide de la [bibliothèques d’algorithme](https://github.com/CopyPeste/CopyPeste/wiki/fr-algorithms-libraries), ces modules effectuent
 des analyses sur les codes sources que contient l’arbre des ports d’OpenBSD.
 
 Pour plus de détails : [Modules d'analyses](https://github.com/CopyPeste/CopyPeste/wiki/fr-analyses-modules)
