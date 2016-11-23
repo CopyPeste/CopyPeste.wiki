@@ -1,8 +1,8 @@
 # Framework
 
 CopyPeste fonctionne sous la forme d'un Framework qui s’occupe de charger en mémoire les différentes entités du projet et d’effectuer la liaison entre ces dernières.
-Tout d'abord, il permet de charger un [modules graphiques](https://github.com/CopyPeste/CopyPeste/wiki/Modules-graphiques)
- par défaut, celui-ci permettant à l'utilisateur d'interagir  avec les différentes fonctionnalités disponibles dans CopyPeste. Ces fonctionnalités, également appelées [modules internes](https://github.com/CopyPeste/CopyPeste/wiki/Modules-internes), sont les commandes, en provenance du module graphique, que le [core](Framework#core) du Framework sera en mesure d’interpréter. De plus, c’est au travers de l’exécution de ces modules internes que l’utilisateur pourra lister, configurer, exécuter chaque [modules d’analyses](https://github.com/CopyPeste/CopyPeste/wiki/Modules-d'analyses) disponible au sein du projet CopyPeste.
+Tout d'abord, il permet de charger un [modules graphiques](https://github.com/CopyPeste/CopyPeste/wiki/fr-ui-modules)
+ par défaut, celui-ci permettant à l'utilisateur d'interagir  avec les différentes fonctionnalités disponibles dans CopyPeste. Ces fonctionnalités, également appelées [modules internes](https://github.com/CopyPeste/CopyPeste/wiki/fr-internal-modules), sont les commandes, en provenance du module graphique, que le [core](fr-Framework#core) du Framework sera en mesure d’interpréter. De plus, c’est au travers de l’exécution de ces modules internes que l’utilisateur pourra lister, configurer, exécuter chaque [modules d’analyses](https://github.com/CopyPeste/CopyPeste/wiki/fr-analyses-modules) disponible au sein du projet CopyPeste.
 
 ### Fonctionnement interne
 
@@ -13,7 +13,7 @@ Le fonctionnement interne de CopyPeste se fait au travers de 4 types d’entité
 
 Afin de fonctionner, le framework CopyPeste utilise son élément principal, appelé core. Cette entité du projet permet en effet, comme expliquer précédemment, de recevoir les interactions utilisateurs provenant du module graphique et de les traiter.
 
-Pour ce faire tous modules graphiques ont accès aux fonctionnalités fournies par le core (également appelées [modules internes](modules-internes)) suivantes:
+Pour ce faire tous modules graphiques ont accès aux fonctionnalités fournies par le core (également appelées [modules internes](fr-internal-modules)) suivantes:
 
 |Action|Nombre de paramètres|paramètres|Description|
 |:---:|:---:|:---:|:---:|
