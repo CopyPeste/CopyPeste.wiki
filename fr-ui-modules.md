@@ -136,4 +136,4 @@ Pour finir, une méthode **running?** devra être implémenté par les modules g
 
 ### Les requires
 
-Du fait que ces modules sont chargés dynamiquement, les chemins d’accès au fichier avec l’utilisation d’un "require_relative" basique peuvent être incorrects. De ce fait, au même titre que les modules d’analyses, il est nécessaire d’utiliser le [Require](Framework#les-requires-dynamiques) spécifique à CopyPeste.
+Du fait que ces modules sont chargés dynamiquement, les chemins d’accès au fichier avec l’utilisation d’un "require_relative" basique peuvent être incorrects. De ce fait, au même titre que les modules d’analyses, il est nécessaire d’utiliser le [Require](fr-Framework#les-requires-dynamiques) spécifique à CopyPeste.
