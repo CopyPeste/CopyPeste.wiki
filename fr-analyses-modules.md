@@ -22,10 +22,6 @@ Ce module est chargé d’enregistrer en base chaque possible duplication, plus 
 
 Ici la description du module
 
-### Find Content Files
-
-Ici la description du module
-
 ## Développement
 
 Les modules d’analyses, développés en ruby, se doivent de respecter un certain format afin de pouvoir être chargés correctement par le core.   
