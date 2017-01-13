@@ -36,62 +36,47 @@ A prompt, similar to the bash prompt, will be displayed in the terminal of the u
 
 UI modules, developed in Ruby, must respect a given format to be loaded correctly by the core's mechanisms.
 
-First of all, all the files related to an UI module must be in the folder 'CopyPeste/public/modules/graphics/'. Plus, the name of the sub folder must match the name of the module. For example, the UI module 'console_mode' is in the folder 'CopyPeste/public/modules/graphics/console_mode/' and loaded interface must be in 'CopyPeste/public/modules/graphics/console_mode/console_mode.rb'.
+First of all, all the files related to an UI module must be in the folder 'CopyPeste/public/modules/graphics/'. Plus, the name of the sub folder must match the name of the module. For example, the UI module 'console_mode' is in the folder 'CopyPeste/public/modules/graphics/console_mode/' and loaded interface must be in 'CopyPeste/public/modules/graphics/console_mode/console_mode.rb'.  
 
-The interface must contain some given elements required to ensure its behaviour.  
-Here is an example:
-
+A module only needs to inherit from `CopyPeste::Modules::Analysis` and to implement the required methods.  
+It will be registered into the framework automatically.  
+Here is an example of the most basic implementation:
 ```ruby
-nameGraphicalModule do
-  description {
-    "This is a console mode graphical module for CopyPeste."
-  }
+class MyModule < CopyPeste::Modules::Analisis
+  attr_reader :authors # must be return a [String]
+  attr_reader :version # must return a [String]
+  attr_reader :description # must return a [String]
+  attr_accessor :options # a [Hash] containing the options
 
-  author { "Team Framework" }
+  ##
+  # Operation of the module
+  # @param [AnalysisResult] result the record to save data on
+  # @return [Boolean] true if execution succeed, false otherwise
+  # @note The persistence is ensured by the framework
+  def run(result)
+    true
+  end
 
-  usage { "Just run it!" }
+   def loop
+   end
 
-  init { module.new() }
+   def running?
+   end
 
-  impl {
-    class module
-
-       def initialize
-       end
-
-       def loop
-       end
-
-       def running?
-       end
-
-       def exec
-       end
+   def exec
+   end
        
-       def get_events
-       end
+   def get_events
+   end
 
-       def set_debug_mode(bool)
-       end
-
-    end
-
-  }
+   def set_debug_mode(bool)
+   end
+end
 ```
-
-### Blocks
-
-Blocks names 'description', 'authors' and 'usage' must return a String. They will be used for formatting or identification purpose.
-
-The 'init' block endorse the role of providing the core the instance of the class handling the execution of the module.
-
-The 'impl' block is where the developer can add the code of his module. It is where the class instantiated in the 'init' block must be defined (or at least available).
 
 ### Link between the core and the analysis module
 
-The instance of the class built in the 'init' block must implement an interface to ensure an expected behaviour.
-
-First of all, a method 'loop' must be implemented. It will be called by the core to render and retrieve the inputs coming from the user. Indeed, thi method must return a hash containing the informations related to the action the core has to make. This hash must be formatted as follow:
+First of all, a method 'loop' must be implemented. It will be called by the core to render and retrieve the inputs coming from the user. Indeed, this method must return a hash containing the informations related to the action the core has to make. This hash must be formatted as follow:
 
 
 ### Le lien entre core et module graphique
